@@ -212,6 +212,8 @@ def triplet_pages(target, panel):
                     rows.append((kind, method_title(name), atom, *map(display_score, values(r))))
                 average = values(means[dataset, budget, group, name])
                 rows.append((kind, f"**{method_title(name)}**", "**三靶平均**", *(f"**{display_score(v)}**" for v in average)))
+            if dataset == "GSE90063" and group == "1":
+                out.insert(2, "[Stat3 结果图与同次训练曲线](../../learning-curves/stat3.md)")
             out.append(table(("类型", "方法", "目标", *HEADERS), rows, numeric=4))
             out.append("[逐靶原始精度 CSV](../scores-per-target.csv) · [组均值原始精度 CSV](../scores-per-triplet.csv)")
             save(f"triplets/{scenario}-{budget}.md", out)
@@ -256,7 +258,7 @@ def main():
     save("README.md", [
         "# 31 种方法的实验结果",
         "[首页排名总表](../README.md) · [原论文任务核对](original-reproduction.md) · "
-        "[八组三靶的逐靶评分](triplets/README.md)",
+        "[八组三靶的逐靶评分](triplets/README.md) · [逐靶结果图和训练曲线](../learning-curves/README.md)",
         MODES,
         "## 四项指标与原始精度",
         GUIDE,

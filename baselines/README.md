@@ -12,8 +12,8 @@
 先按批次计算每基因效应，再按各批次目标单靶测试细胞数加权。比较实测值时使用同一训练对照。详细定义见[指标与公式](../results/formulas.md)。
 
 ```sh
-python baselines/run.py --prepared work --panel 1 --case GSE90063_Stat3 --out baseline-runs --budget zero
+python baselines/run.py --prepared work --panel 1 --case GSE90063_Stat3 --out baseline-runs --check-published
 python baselines/full.py --full training/experiments/full --out baseline-runs/full
 ```
 
-代码使用[准备步骤](../protocol/README.md)生成的输入。全测输出包含 24 折、每折六种基线和真值的效应向量。零测脚本保留旧冻结读入方式，运行时传入 zero。发布的结果归档可以直接用于离线计分对照。[结果导航](../results/README.md)
+代码使用[准备步骤](../protocol/README.md)生成的输入。全测输出包含 24 折、每折六种基线和真值的效应向量。零测脚本使用冻结划分，输出五种基线的逐基因预测、实测效应和四项分数。参数 `--check-published` 将这些向量及分数与本仓库的零测结果逐项核对。[结果导航](../results/README.md)

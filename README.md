@@ -2,7 +2,7 @@
 
 **Single-target recovery from combinatorial perturbations.** 在 GSE90063 和 GSE211862 中，从已测组合推断单独施加某个靶点时的 RNA 表达变化。两个数据集各选四组三靶，每个靶点轮流评分。本仓库汇总 **31 种方法、1,488 项模型评分**。
 
-[四项指标完整 CSV](results/scores-summary.csv) ｜ [逐组合、逐靶结果](results/triplets/README.md) ｜ [训练与验证曲线](learning-curves/README.md) ｜ [数据及划分](protocol/README.md) ｜ [Word 总表](results/31-method-report.docx)
+[四项指标完整 CSV](results/scores-summary.csv) ｜ [逐组合、逐靶结果](results/triplets/README.md) ｜ [结果图与训练曲线](learning-curves/README.md) ｜ [数据及划分](protocol/README.md) ｜ [Word 总表](results/31-method-report.docx)
 
 ## 31 种方法总表
 
@@ -12,7 +12,7 @@
 | 排名 | 方法与原论文 | 期刊／会议及年份 | 原论文任务 | 原论文输入 | 原论文输出 | 模型架构与创新 | GSE90063 零测 ↑ | GSE90063 全测 ↑ | GSE211862 零测 ↑ | GSE211862 全测 ↑ |
 | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |
 | 1 | ![ReMasker](results/badges/ReMasker.svg)<br>[ReMasker: Imputing Tabular Data with Masked Autoencoding](https://proceedings.iclr.cc/paper_files/paper/2024/hash/258d234a229d1612a565f9d9a63e3e80-Abstract-Conference.html) | ICLR 2024 | 利用部分可见的表格数据恢复缺失值。 | 有缺失值的表格、原始缺失掩码和额外训练掩码。 | 表格缺失单元格的估计值。 | Transformer 掩码自编码器。从已观测元素再随机遮挡一部分，以重建这些已知答案训练。 | 0.7284 | 0.6340 | 0.3557 | 0.5289 |
-| 2 | ![PMAE](results/badges/PMAE.svg)<br>[To Predict or Not to Predict? Proportionally Masked Autoencoders for Tabular Data Imputation](https://ojs.aaai.org/index.php/AAAI/article/view/33967) | AAAI 2025 | 考虑不同特征的缺失比例，改善表格补全。 | 有缺失项的表格和列的缺失情况。 | 缺失单元格的预测值与插补后的表格。 | 比例掩码自编码器。根据观测与缺失比例设置训练掩码，本机采用作者的 MLP-Mixer 分支。 | 0.7273 | 0.6347 | 0.5509 | 0.6231 |
+| 2 | ![PMAE](results/badges/PMAE.svg)<br>[To Predict or Not to Predict? Proportionally Masked Autoencoders for Tabular Data Imputation](https://ojs.aaai.org/index.php/AAAI/article/view/33967) | AAAI 2025 | 考虑不同特征的缺失比例，改善表格补全。 | 有缺失项的表格和列的缺失情况。 | 缺失单元格的预测值与插补后的表格。 | 比例掩码自编码器。根据观测与缺失比例设置训练掩码，本机按论文思路实现 MLP-Mixer，用于补全七种非对照扰动条件。 | 0.7273 | 0.6347 | 0.5509 | 0.6231 |
 | 3 | ![TabINR](results/badges/TabINR.svg)<br>[TabINR: An Implicit Neural Representation Framework for Tabular Data Imputation](https://arxiv.org/abs/2510.01136) | arXiv 2025<br>预印本 | 把带缺值的表格视为可由神经函数重建的对象。 | 表格观测条目及其行、列标识。 | 查询行列位置得到的单元值，包括缺失项。 | 隐式神经表示。将行与列的潜在表示送进神经函数，学习从坐标到单元格数值的映射。 | 0.7262 | 0.6337 | 0.4353 | 0.5043 |
 | 4 | ![Polynormer](results/badges/Polynormer.svg)<br>[Polynormer: Polynomial-Expressive Graph Transformer in Linear Time](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4ff87ac8f2f86bd471e25bed6eb69d77-Abstract-Conference.html) | ICLR 2024 | 让图模型既能汇集全图信息，又能控制计算量。 | 图结构、节点特征及已有节点标签。 | 节点类别或节点表示。 | 图 Transformer。用局部到全局的线性注意力学习高阶等变多项式关系。 | 0.7140 | 0.6286 | 0.6318 | 0.6538 |
 | 5 | ![CHAT-GNN](results/badges/CHAT-GNN.svg)<br>[Channel-Attentive Graph Neural Networks](https://ieeexplore.ieee.org/document/10884168) | IEEE ICDM 2024 | 减少图神经网络反复传递信息时把不同节点表示变得过于相似的问题。 | 带特征和训练标签的图节点及其连接。 | 节点类别及学习得到的节点表示。 | 通道注意力图神经网络。对每个邻居的各个特征通道分别学习信息权重。 | 0.7128 | 0.6261 | 0.6342 | 0.6384 |
@@ -51,14 +51,15 @@
 ### 怎么读结果
 
 - **零测**沿用上个项目的冻结划分。以 A 为目标时，所有 A 单靶细胞退出训练和验证，用固定留出的 A 单靶细胞评分。
-- **全测**将对照与每个扰动条件分别按 **70∶15∶15** 划分。目标单靶的训练和验证细胞可以使用，测试细胞只用于评分。两套协议的目标测试细胞不同。
+- **全测**将对照与每个扰动条件分别按 **70∶15∶15** 划分。目标单靶的训练细胞可以使用。采用验证选点的方法可以读取目标单靶验证细胞。测试细胞只用于评分。两套协议的目标测试细胞不同。
 - **汇总**先平均同组三个靶点，再平均四个三靶组。主表显示全部 2,000 个评估基因的 ATE-Pearson。ATE-R²、Top20 Pearson、Top20 R² 和同协议基线见 [完整分数](results/scores-summary.csv) 与 [指标公式](results/formulas.md)。
 - **普通基线**以相同训练数据计算，包括对照零效应、训练条件均值及组合减搭档。全测还计算可见单靶均值。每种方法的适配、选点与训练输入见 [方法和复现入口](training/README.md)。
 
 ## 图、数据与复现
 
 - [五图图集](gallery/README.md)覆盖任务、方法思路和三张主要结果图。[五图 PDF](gallery/figures/five_figures.pdf)
-- [逐折训练与验证曲线](learning-curves/README.md)覆盖有训练或拟合轨迹的 29 种方法。TabPFNv2 与 MapPFN 使用冻结权重，方法页提供推断说明。
+- [逐靶结果图与同次运行曲线](learning-curves/README.md)按方法、数据集、三靶组、目标和协议排列。每张预测图标出当折四项分数。冻结权重推断的曲线栏留空。
+- [Stat3 四方法结果图](learning-curves/stat3.md)并排展示 GSE90063 第 1 组的实测、预测与对应训练曲线。
 - [SAMS-VAE 机制和 Myod1 示例](sams-vae/README.md)把逐基因实测、预测和对应训练记录连在一起。
 - [数据与划分](protocol/README.md)提供两套数据的 GEO 来源、冻结划分和本次使用的三靶条件。[恢复方向和各条件细胞数](protocol/directions/README.md)
 - [原论文任务复现核对](results/original-reproduction.md)逐项说明本机已运行的原论文任务、与作者报告的差异和可比范围。
@@ -74,6 +75,7 @@
 python -m pip install -r gallery/requirements.txt
 python results/verify_scores.py
 python gallery/scripts/plot_results.py
+python learning-curves/plot_predictions.py
 ~~~
 
 数据为小鼠单细胞表达。GSE90063 使用未刺激的骨髓来源树突细胞，GSE211862 使用 48 小时的小鼠胚胎成纤维细胞（重复 1）。本项目沿用上一个公开项目的三靶组合与零测划分。[GSE90063 GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90063) · [GSE211862 GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211862) · [上一项目](https://github.com/myc961/triplet-single-target-recovery)

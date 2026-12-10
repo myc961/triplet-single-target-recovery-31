@@ -84,7 +84,7 @@ def protocol():
 
 def method_overview():
     fig,ax=setup_diagram("Four modeling routes to the same query",
-                          "Examples of the method families used in the release. Training uses only the designated fitting partition.")
+                          "Examples of the method families used in the release. Fitting or inference context uses the designated training partition.")
     centers=(.70,.545,.390,.235)
     names=("Generative expression models\nSAMS-VAE · CRADLE-VAE · CellCap",
            "Models of target combinations\nLatentAdditive · Set Transformer · Janossy Pooling",
@@ -96,7 +96,7 @@ def method_overview():
         box(ax,.297,y-.044,.362,.089,label,"#E7F3F0","#BCDDDA",10)
         arrow(ax,.216,.466,.282,y)
         arrow(ax,.674,y,.737,.466+(y-.466)*.36)
-    ax.text(.50,.119,"Model selection uses validation data. The held-out target-only cells are reserved for scoring.",
+    ax.text(.50,.119,"Validation guides checkpoint selection where applicable. Held-out target cells are reserved for scoring.",
             ha="center",fontsize=10.4,color=MUTED)
     return fig
 

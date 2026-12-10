@@ -2,7 +2,7 @@
 
 **组合**　Nfkb1 + Stat1 + Stat3
 
-[八组索引](README.md) · [四项指标汇总 CSV](../scores-summary.csv) · [全部方法及论文](../../README.md)
+[八组索引](README.md) · [四项指标汇总 CSV](../scores-summary.csv) · [全部方法及论文](../../README.md) · [Stat3 结果图与同次训练曲线](../../learning-curves/stat3.md)
 
 同组每次只恢复一个靶点。三靶平均等权汇总三个单靶指标。留出的测试细胞数为 Nfkb1 726、Stat1 656、Stat3 355。
 

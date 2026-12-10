@@ -1,6 +1,6 @@
 # 31 种方法的实验结果
 
-[首页排名总表](../README.md) · [原论文任务核对](original-reproduction.md) · [八组三靶的逐靶评分](triplets/README.md)
+[首页排名总表](../README.md) · [原论文任务核对](original-reproduction.md) · [八组三靶的逐靶评分](triplets/README.md) · [逐靶结果图和训练曲线](../learning-curves/README.md)
 
 零测沿用 GitHub 冻结划分，目标单靶细胞全部退出训练和验证。全测将对照和各扰动条件分别按 70%／15%／15% 划分，使用目标单靶的训练细胞。两套协议的单靶测试细胞不同，测试样本变化也会影响两套成绩之间的分差。
 

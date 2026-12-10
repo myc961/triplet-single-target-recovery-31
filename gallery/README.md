@@ -2,6 +2,10 @@
 
 [下载五图 PDF](figures/five_figures.pdf) · [回到 31 种方法总表](../README.md#31-种方法总表)
 
+## 实测与预测效应
+
+[Stat3 的四模型六边形密度图及对应曲线](../learning-curves/stat3.md) · [31 种方法的逐靶结果和训练曲线](../learning-curves/README.md)
+
 ## 三靶轮换和两套划分
 
 ![三靶轮换。零测隐藏目标单靶训练与验证，全测是逐条件的 70／15／15](figures/01_task.png)

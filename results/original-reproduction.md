@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- |
 | [SAMS-VAE](https://papers.neurips.cc/paper_files/paper/2023/hash/0001ca33ba34ce0351e4612b744b3936-Abstract-Conference.html) | Norman 未见组合，作者划分 0、种子 0 | 测试 ATE-Pearson 0.7073，ATE-R² 0.4820 | 测试 ATE-Pearson 0.6933，ATE-R² 0.4658 | 同作者配置完成 30,000 步，分数接近。原生指标已保存，随后的附加基线统计遇到内存限制。 |
 | [CRADLE-VAE](https://ojs.aaai.org/index.php/AAAI/article/view/33695) | Norman 3σ 未见组合，划分 0 | 五划分 ATE-Pearson 0.7119±0.03，ATE-R² 0.5040±0.04 | 单划分 ATE-Pearson 0.6772，ATE-R² 0.4522 | 单划分完成。验证损失第 42 轮最佳，第 92 轮早停。原文另报 QCPR，本机未测。 |
-| [PerturbedVAE](https://proceedings.mlr.press/v306/jiang26ad.html) | Norman 用单靶预测未见双靶 | 效应 Pearson 0.6869±0.0005，表达均值 R² 0.9865±0.0009 | 效应 Pearson 0.7788±0.0133，表达均值 R² 0.9868±0.0006 | 五个种子均完成。纳入的细胞和双靶条件与论文有差异，指标仅作参考。 |
+| [PerturbedVAE](https://proceedings.mlr.press/v306/jiang26ad.html) | Norman 用单靶预测未见双靶 | 表 14 条件级 Δ-Pearson 0.6869±0.0005，R² 0.9965±0.0005。表 2 细胞级 R² 0.9865±0.0009 | 效应 Pearson 0.7788±0.0133，标准表达均值 R² 0.9868±0.0006 | 五个种子均完成。细胞、双靶条件与评估定义有差异，分数仅并列记录。 |
 | [CellCap](https://pubmed.ncbi.nlm.nih.gov/40187352/) | 图 2 模拟场景 3，共享程序随伪时间的变化 | P1 Pearson −0.842，P2 Pearson −0.846 | P1 Pearson −0.8701，P2 Pearson −0.8493 | 使用作者脚本重新生成模拟数据，第 938 轮早停。两个方向与原文一致，数值接近。 |
 | [scDisInFact](https://www.nature.com/articles/s41467-024-45227-w) | 模拟数据共享潜变量的批次混合 | 图 2d 九个模拟的平均 ASW 0.9578 | 作者开放示例矩阵的 ASW 0.9562 | 完成一个示例，指标与原文模拟范围一致。训练目标有下降记录，未设独立验证损失。 |
 | [scLAMBDA](https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/) | Adamson 未见单靶，划分 0 | 十划分平均 PCC 0.786 | 单划分 22 个留出靶点平均 PCC 0.8192 | 完成 200 轮。本机由 GEARS 版本矩阵筛选 5,000 个高变基因，比较范围为一个划分。 |

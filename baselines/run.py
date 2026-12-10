@@ -1,5 +1,6 @@
-"""Fit the six published cell-derived baselines on one prepared three-target fold."""
+"""Fit the five published zero-budget baselines on one prepared three-target fold."""
 import argparse
+import csv
 import os
 from pathlib import Path
 import sys
@@ -9,10 +10,10 @@ import numpy as np
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "results"))
-from verify_scores import compare, read, score, write
+from verify_scores import METRICS, match, rows, score
 
 
-def predictions(case, budget):
+def predictions(case):
     """Only training rows are used here. Each capture has its own controls and estimates."""
     obs = case["obs"]
     train = case["train"]
@@ -47,9 +48,7 @@ def predictions(case, budget):
             "TripleCorrection": from_first + from_second - from_triple,
         }
         target_train = int((cells["condition"] == target).sum())
-        if budget == "few10":
-            estimates["ObservedFewMean"] = mean(target) - control
-        elif target_train:
+        if target_train:
             raise ValueError("The target single condition must be hidden at zero budget")
         for method, effect in estimates.items():
             by_method.setdefault(method, {})[str(batch)] = effect
@@ -58,23 +57,27 @@ def predictions(case, budget):
     return by_method, support
 
 
-def check_reference(scores, vectors, dataset, panel, budget, target):
-    records = {r["method"]: r for r in read("per_target.csv")
-               if r["dataset"] == dataset and r["panel"] == str(panel) and r["budget"] == budget
-               and r["target"] == target and r["origin"] == "baseline"}
+def check_reference(scores, vectors, dataset, panel, target):
+    records = {
+        row["method"]: row for row in rows("scores-per-target.csv")
+        if row["dataset"] == dataset and row["panel"] == str(panel)
+        and row["budget"] == "zero" and row["target"] == target
+        and row["category"] == "baseline"
+    }
     if set(records) != set(vectors):
-        raise ValueError("Published and rebuilt method names differ")
-    maximum = 0.
-    with np.load(REPO / "results" / f"{dataset}_effects.npz", allow_pickle=False) as published:
+        raise ValueError("Published and rebuilt baseline names differ")
+    maximum = 0.0
+    fold = f"panel{panel}__{dataset}_{target}"
+    with np.load(REPO / "results/vectors/zero.npz", allow_pickle=False) as published:
         for row in scores:
-            name = row["method"]
-            reference = records[name]
-            compare(row, reference, name)
-            for field, generated in vectors[name].items():
-                stored = published[field][int(reference[field + "_row"])]
+            method = row["method"]
+            match(tuple(row[metric] for metric in METRICS), records[method], (fold, method))
+            for field, generated in vectors[method].items():
+                key = f"{fold}__{method if field == 'prediction' else 'truth'}"
+                stored = published[key]
                 maximum = max(maximum, float(np.max(np.abs(stored - generated))))
                 np.testing.assert_allclose(stored, generated, atol=1e-10, rtol=1e-10)
-    print(f"{target} {budget}: {len(scores)} baselines verified; maximum vector discrepancy {maximum:.3g}")
+    print(f"{fold} zero: {len(scores)} baselines verified; maximum vector discrepancy {maximum:.3g}")
 
 
 def main():
@@ -82,7 +85,7 @@ def main():
     parser.add_argument("--prepared", type=Path, required=True, help="Output root of protocol/prepare.py")
     parser.add_argument("--panel", type=int, choices=(1, 2, 3, 4), required=True)
     parser.add_argument("--case", required=True, help="One prepared dataset_target, e.g. GSE90063_Stat3")
-    parser.add_argument("--budget", choices=("zero", "few10"), help="Default: run both budgets")
+    parser.add_argument("--budget", choices=("zero",), default="zero", help="Frozen zero-budget split (default: zero)")
     parser.add_argument("--out", type=Path, required=True, help="Writable output root")
     parser.add_argument("--check-published", action="store_true", help="Compare regenerated scores and vectors to the release")
     args = parser.parse_args()
@@ -101,24 +104,27 @@ def main():
     if args.case not in benchdata.specs:
         parser.error(f"Prepare {args.case} in panel {args.panel} before running this command")
     root = args.out.resolve() / f"panel{args.panel}" / "baselines"
-    for budget in ([args.budget] if args.budget else benchdata.BUDGETS):
-        case = benchdata.get_case(args.case, budget)
-        estimates, support = predictions(case, budget)
-        output_rows = []
-        vectors = {}
-        for method, per_batch in estimates.items():
-            dest = root / method / "outputs" / args.case / budget
-            benchdata.save_eval(args.case, budget, per_batch, dest)
-            benchdata.write_json(dest / "training_support.json", dict(batch_support=support, fallback_captures=[]))
-            with np.load(dest / "paired_vectors.npz", allow_pickle=False) as pair:
-                vectors[method] = {field: pair[field] for field in ("prediction", "truth")}
-            metrics = score(**vectors[method])
-            output_rows.append(dict(panel=args.panel, dataset=benchdata.specs[args.case]["dataset"],
-                                    budget=budget, target=case["target"], method=method, **metrics))
-        write(root / f"{args.case}_{budget}_scores.csv", output_rows)
-        if args.check_published:
-            check_reference(output_rows, vectors, benchdata.specs[args.case]["dataset"],
-                            args.panel, budget, case["target"])
+    budget = args.budget
+    case = benchdata.get_case(args.case, budget)
+    estimates, support = predictions(case)
+    output_rows = []
+    vectors = {}
+    dataset = benchdata.specs[args.case]["dataset"]
+    for method, per_batch in estimates.items():
+        dest = root / method / "outputs" / args.case / budget
+        benchdata.save_eval(args.case, budget, per_batch, dest)
+        benchdata.write_json(dest / "training_support.json", dict(batch_support=support, fallback_captures=[]))
+        with np.load(dest / "paired_vectors.npz", allow_pickle=False) as pair:
+            vectors[method] = {field: pair[field] for field in ("prediction", "truth")}
+        metrics = dict(zip(METRICS, score(**vectors[method])))
+        output_rows.append(dict(panel=args.panel, dataset=dataset, budget=budget,
+                                target=case["target"], method=method, **metrics))
+    with (root / f"{args.case}_{budget}_scores.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=output_rows[0].keys())
+        writer.writeheader()
+        writer.writerows(output_rows)
+    if args.check_published:
+        check_reference(output_rows, vectors, dataset, args.panel, case["target"])
     print(f"Wrote cell-derived baseline results under {root}")
 
 
