@@ -1,0 +1,72 @@
+[
+  {
+    "method": "TabR",
+    "family": "表格回归",
+    "venue": "ICLR 2024",
+    "description": "学习特征后检索相似训练行，结合邻居的已知响应做回归。",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/4ef594af0d9a519db8fb292452c461fa-Abstract-Conference.html"
+  },
+  {
+    "method": "RealMLP",
+    "family": "表格回归",
+    "venue": "NeurIPS 2024",
+    "description": "使用作者 RealMLP-TD-S 分支的特征缩放、层参数化与非线性，直接回归表达变化。",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/2ee1c87245956e3eaa71aaba5f5753eb-Abstract-Conference.html"
+  },
+  {
+    "method": "GRANDE",
+    "family": "表格回归",
+    "venue": "ICLR 2024",
+    "description": "用梯度同时训练多棵硬分裂树，再组合各棵树的数值预测。",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/109cf25cbc36037deecdbeabfa199956-Abstract-Conference.html"
+  },
+  {
+    "method": "Polynormer",
+    "family": "条件图",
+    "venue": "ICLR 2024",
+    "description": "在八个条件节点上先传播局部消息，再用全图注意力汇合信息。",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/4ff87ac8f2f86bd471e25bed6eb69d77-Abstract-Conference.html"
+  },
+  {
+    "method": "CHAT-GNN",
+    "family": "条件图",
+    "venue": "IEEE ICDM 2024",
+    "description": "按通道学习每个相邻条件的信息应保留多少。",
+    "url": "https://ieeexplore.ieee.org/document/10884168"
+  },
+  {
+    "method": "TaylorNet",
+    "family": "条件图",
+    "venue": "Neurocomputing 2024",
+    "description": "用可学习的 Taylor 多项式图滤波，合并一至多步邻居的表达信息。",
+    "url": "https://doi.org/10.1016/j.neucom.2024.128358"
+  },
+  {
+    "method": "ReMasker",
+    "family": "缺失值补全",
+    "venue": "ICLR 2024",
+    "description": "额外遮住已观测的表格条目，训练 Transformer 自编码器把它们补回。",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/258d234a229d1612a565f9d9a63e3e80-Abstract-Conference.html"
+  },
+  {
+    "method": "PMAE",
+    "family": "缺失值补全",
+    "venue": "AAAI 2025",
+    "description": "按观测比例设置训练掩码，使用论文中的 MLP-Mixer 分支重建缺失值。",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33967"
+  },
+  {
+    "method": "TabINR",
+    "family": "缺失值补全",
+    "venue": "arXiv 2025",
+    "description": "将表格表示为一个神经函数，用行与列的潜在表示预测缺失条目。",
+    "url": "https://arxiv.org/abs/2510.01136"
+  },
+  {
+    "method": "xLSTM-mLSTM",
+    "family": "矩阵记忆",
+    "venue": "NeurIPS 2024",
+    "description": "将训练对照和组合条件编成短序列，用作者的 mLSTM 矩阵记忆单元校正上下文均值。",
+    "url": "https://papers.nips.cc/paper_files/paper/2024/hash/c2ce2f2701c10a2b2f2ea0bfa43cfaa3-Abstract-Conference.html"
+  }
+]

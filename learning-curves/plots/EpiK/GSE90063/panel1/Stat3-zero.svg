@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="366" viewBox="0 0 690 366" role="img">
+<title>EpiK / GSE90063 / Triplet 1 / Stat3 / zero</title>
+<rect width="690" height="366" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="18" y="24" font-size="16" text-anchor="start" fill="#173447" font-weight="700">EpiK / GSE90063 / Triplet 1 / Stat3 / zero</text>
+<text x="18" y="44" font-size="10" text-anchor="start" fill="#425966">Training objective logged during optimizer iterations. 7 separate traces.</text>
+<text x="72" y="65" font-size="12" text-anchor="start" fill="#173447" font-weight="700">training objective</text>
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#DCE5E7" />
+<text x="67" y="172" font-size="10" text-anchor="end" fill="#173447">3.572</text>
+<line x1="72.00" y1="121.50" x2="650.00" y2="121.50" stroke="#DCE5E7" />
+<text x="67" y="126" font-size="10" text-anchor="end" fill="#173447">3.857</text>
+<line x1="72.00" y1="75.00" x2="650.00" y2="75.00" stroke="#DCE5E7" />
+<text x="67" y="79" font-size="10" text-anchor="end" fill="#173447">4.142</text>
+<line x1="72.00" y1="75.00" x2="72.00" y2="168.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#A2B3B8" />
+<polyline points="72.0,87.1 124.5,107.3 177.1,116.4 229.6,126.3 282.2,131.2 334.7,131.6 387.3,131.6 439.8,131.7 492.4,131.7 544.9,131.7 597.5,131.7" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,80.9 124.5,105.0 177.1,118.0 229.6,128.3 282.2,133.3 334.7,133.6 387.3,133.6 439.8,133.7 492.4,133.7 544.9,133.7 597.5,133.7 650.0,133.7" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,118.4 124.5,146.6 177.1,153.2 229.6,158.7 282.2,163.3 334.7,164.5 387.3,164.6 439.8,164.6 492.4,164.6 544.9,164.6 597.5,164.6 650.0,164.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,90.9 124.5,115.4 177.1,124.0 229.6,131.6 282.2,135.9 334.7,136.3 387.3,136.3 439.8,136.3 492.4,136.3 544.9,136.3 597.5,136.3" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,92.5 124.5,117.1 177.1,126.1 229.6,134.8 282.2,140.1 334.7,141.4 387.3,141.7 439.8,142.1 492.4,142.1 544.9,142.1 597.5,142.1 650.0,142.1" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,78.4 124.5,104.4 177.1,116.0 229.6,126.5 282.2,133.4 334.7,134.4 387.3,134.6 439.8,134.9 492.4,135.0 544.9,135.0 597.5,135.0" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,89.4 124.5,116.0 177.1,124.9 229.6,136.8 282.2,144.5 334.7,146.9 387.3,147.1 439.8,147.3 492.4,147.4 544.9,147.4 597.5,147.4" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<line x1="72.00" y1="168.00" x2="72.00" y2="171.00" stroke="#A2B3B8" />
+<text x="72" y="183" font-size="10" text-anchor="middle" fill="#173447">1</text>
+<line x1="229.64" y1="168.00" x2="229.64" y2="171.00" stroke="#A2B3B8" />
+<text x="230" y="183" font-size="10" text-anchor="middle" fill="#173447">4</text>
+<line x1="334.73" y1="168.00" x2="334.73" y2="171.00" stroke="#A2B3B8" />
+<text x="335" y="183" font-size="10" text-anchor="middle" fill="#173447">6</text>
+<line x1="492.36" y1="168.00" x2="492.36" y2="171.00" stroke="#A2B3B8" />
+<text x="492" y="183" font-size="10" text-anchor="middle" fill="#173447">9</text>
+<line x1="650.00" y1="168.00" x2="650.00" y2="171.00" stroke="#A2B3B8" />
+<text x="650" y="183" font-size="10" text-anchor="middle" fill="#173447">12</text>
+<text x="72" y="199" font-size="12" text-anchor="start" fill="#173447" font-weight="700">Validation not logged during optimization</text>
+<text x="72" y="255" font-size="11" text-anchor="start" fill="#657783">No per-iteration validation measurements.</text>
+<text x="361" y="341" font-size="11" text-anchor="middle" fill="#173447">optimizer iteration</text>
+<text x="18" y="358" font-size="9" text-anchor="start" fill="#425966">Axes use individual scales. Numeric values are in history.csv.gz.</text>
+</g>
+</svg>

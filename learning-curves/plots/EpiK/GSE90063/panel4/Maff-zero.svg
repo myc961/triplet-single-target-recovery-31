@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="366" viewBox="0 0 690 366" role="img">
+<title>EpiK / GSE90063 / Triplet 4 / Maff / zero</title>
+<rect width="690" height="366" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="18" y="24" font-size="16" text-anchor="start" fill="#173447" font-weight="700">EpiK / GSE90063 / Triplet 4 / Maff / zero</text>
+<text x="18" y="44" font-size="10" text-anchor="start" fill="#425966">Training objective logged during optimizer iterations. 7 separate traces.</text>
+<text x="72" y="65" font-size="12" text-anchor="start" fill="#173447" font-weight="700">training objective</text>
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#DCE5E7" />
+<text x="67" y="172" font-size="10" text-anchor="end" fill="#173447">1.629</text>
+<line x1="72.00" y1="121.50" x2="650.00" y2="121.50" stroke="#DCE5E7" />
+<text x="67" y="126" font-size="10" text-anchor="end" fill="#173447">2.972</text>
+<line x1="72.00" y1="75.00" x2="650.00" y2="75.00" stroke="#DCE5E7" />
+<text x="67" y="79" font-size="10" text-anchor="end" fill="#173447">4.315</text>
+<line x1="72.00" y1="75.00" x2="72.00" y2="168.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#A2B3B8" />
+<polyline points="72.0,86.1 113.3,89.3 154.6,90.8 195.9,90.9 237.1,91.0 278.4,91.1 319.7,91.1 361.0,91.1 402.3,91.1 443.6,91.1 484.9,91.1" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,142.4 113.3,149.8 154.6,158.3 195.9,161.1 237.1,163.1 278.4,164.2 319.7,164.5 361.0,164.5 402.3,164.5 443.6,164.6 484.9,164.6 526.1,164.6 567.4,164.6 608.7,164.6 650.0,164.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,84.5 113.3,88.0 154.6,92.7 195.9,93.2 237.1,93.3 278.4,93.3 319.7,93.4 361.0,93.4 402.3,93.4 443.6,93.4 484.9,93.4" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,82.8 113.3,88.4 154.6,89.1 195.9,89.5 237.1,89.5 278.4,89.5 319.7,89.5 361.0,89.5 402.3,89.6 443.6,89.6 484.9,89.6 526.1,89.6 567.4,89.6 608.7,89.6 650.0,89.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,90.5 113.3,94.6 154.6,98.5 195.9,98.8 237.1,98.9 278.4,98.9 319.7,99.0 361.0,99.0 402.3,99.0 443.6,99.0 484.9,99.0 526.1,99.0 567.4,99.0" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,80.6 113.3,86.1 154.6,87.7 195.9,87.8 237.1,88.1 278.4,88.7 319.7,88.7 361.0,88.7 402.3,88.7 443.6,88.7 484.9,88.7 526.1,88.7" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,78.4 113.3,80.7 154.6,85.4 195.9,86.2 237.1,86.3 278.4,86.4 319.7,86.5 361.0,86.5 402.3,86.5 443.6,86.5 484.9,86.5" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<line x1="72.00" y1="168.00" x2="72.00" y2="171.00" stroke="#A2B3B8" />
+<text x="72" y="183" font-size="10" text-anchor="middle" fill="#173447">1</text>
+<line x1="195.86" y1="168.00" x2="195.86" y2="171.00" stroke="#A2B3B8" />
+<text x="196" y="183" font-size="10" text-anchor="middle" fill="#173447">4</text>
+<line x1="361.00" y1="168.00" x2="361.00" y2="171.00" stroke="#A2B3B8" />
+<text x="361" y="183" font-size="10" text-anchor="middle" fill="#173447">8</text>
+<line x1="526.14" y1="168.00" x2="526.14" y2="171.00" stroke="#A2B3B8" />
+<text x="526" y="183" font-size="10" text-anchor="middle" fill="#173447">12</text>
+<line x1="650.00" y1="168.00" x2="650.00" y2="171.00" stroke="#A2B3B8" />
+<text x="650" y="183" font-size="10" text-anchor="middle" fill="#173447">15</text>
+<text x="72" y="199" font-size="12" text-anchor="start" fill="#173447" font-weight="700">Validation not logged during optimization</text>
+<text x="72" y="255" font-size="11" text-anchor="start" fill="#657783">No per-iteration validation measurements.</text>
+<text x="361" y="341" font-size="11" text-anchor="middle" fill="#173447">optimizer iteration</text>
+<text x="18" y="358" font-size="9" text-anchor="start" fill="#425966">Axes use individual scales. Numeric values are in history.csv.gz.</text>
+</g>
+</svg>

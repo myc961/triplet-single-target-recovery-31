@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="366" viewBox="0 0 690 366" role="img">
+<title>xLSTM-mLSTM / GSE211862 / Triplet 1 / Ascl1 / zero</title>
+<rect width="690" height="366" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="18" y="24" font-size="16" text-anchor="start" fill="#173447" font-weight="700">xLSTM-mLSTM / GSE211862 / Triplet 1 / Ascl1 / zero</text>
+<text x="18" y="44" font-size="10" text-anchor="start" fill="#425966">Checkpoint used for prediction: step 672.</text>
+<text x="72" y="65" font-size="12" text-anchor="start" fill="#173447" font-weight="700">train loss</text>
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#DCE5E7" />
+<text x="67" y="172" font-size="10" text-anchor="end" fill="#173447">0.004736</text>
+<line x1="72.00" y1="121.50" x2="650.00" y2="121.50" stroke="#DCE5E7" />
+<text x="67" y="126" font-size="10" text-anchor="end" fill="#173447">0.0458</text>
+<line x1="72.00" y1="75.00" x2="650.00" y2="75.00" stroke="#DCE5E7" />
+<text x="67" y="79" font-size="10" text-anchor="end" fill="#173447">0.08687</text>
+<line x1="72.00" y1="75.00" x2="72.00" y2="168.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#A2B3B8" />
+<line x1="639.86" y1="75.00" x2="639.86" y2="168.00" stroke="#173447" stroke-dasharray="4 3" opacity=".68"/>
+<polyline points="72.0,78.4 82.1,85.5 92.3,94.5 102.4,108.4 112.6,119.5 122.7,131.0 132.8,141.3 143.0,148.9 153.1,152.3 163.3,154.2 173.4,156.8 183.5,158.1 193.7,158.1 203.8,157.6 214.0,158.2 224.1,159.4 234.2,160.5 244.4,159.8 254.5,160.7 264.7,159.9 274.8,161.3 284.9,161.2 295.1,161.3 305.2,162.3 315.4,162.2 325.5,162.1 335.6,162.5 345.8,161.8 355.9,162.8 366.1,162.5 376.2,162.9 386.4,163.4 396.5,162.0 406.6,163.3 416.8,162.9 426.9,162.9 437.1,163.4 447.2,163.5 457.3,163.1 467.5,163.8 477.6,164.1 487.8,162.9 497.9,163.6 508.0,164.0 518.2,163.9 528.3,163.9 538.5,163.7 548.6,164.3 558.7,164.2 568.9,164.3 579.0,164.3 589.2,164.4 599.3,164.3 609.4,164.3 619.6,164.3 629.7,163.9 639.9,164.6 650.0,164.4" fill="none" stroke="#11675E" stroke-width="1.5" opacity="1"/>
+<line x1="72.00" y1="168.00" x2="72.00" y2="171.00" stroke="#A2B3B8" />
+<text x="72" y="183" font-size="10" text-anchor="middle" fill="#173447">0</text>
+<line x1="216.50" y1="168.00" x2="216.50" y2="171.00" stroke="#A2B3B8" />
+<text x="216" y="183" font-size="10" text-anchor="middle" fill="#173447">171</text>
+<line x1="361.00" y1="168.00" x2="361.00" y2="171.00" stroke="#A2B3B8" />
+<text x="361" y="183" font-size="10" text-anchor="middle" fill="#173447">342</text>
+<line x1="505.50" y1="168.00" x2="505.50" y2="171.00" stroke="#A2B3B8" />
+<text x="506" y="183" font-size="10" text-anchor="middle" fill="#173447">513</text>
+<line x1="650.00" y1="168.00" x2="650.00" y2="171.00" stroke="#A2B3B8" />
+<text x="650" y="183" font-size="10" text-anchor="middle" fill="#173447">684</text>
+<text x="72" y="199" font-size="12" text-anchor="start" fill="#173447" font-weight="700">Validation MSE</text>
+<line x1="72.00" y1="302.00" x2="650.00" y2="302.00" stroke="#DCE5E7" />
+<text x="67" y="306" font-size="10" text-anchor="end" fill="#173447">0.01066</text>
+<line x1="72.00" y1="255.50" x2="650.00" y2="255.50" stroke="#DCE5E7" />
+<text x="67" y="260" font-size="10" text-anchor="end" fill="#173447">0.04821</text>
+<line x1="72.00" y1="209.00" x2="650.00" y2="209.00" stroke="#DCE5E7" />
+<text x="67" y="213" font-size="10" text-anchor="end" fill="#173447">0.08575</text>
+<line x1="72.00" y1="209.00" x2="72.00" y2="302.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="302.00" x2="650.00" y2="302.00" stroke="#A2B3B8" />
+<line x1="639.86" y1="209.00" x2="639.86" y2="302.00" stroke="#173447" stroke-dasharray="4 3" opacity=".68"/>
+<polyline points="72.0,212.4 82.1,220.1 92.3,229.9 102.4,244.9 112.6,255.8 122.7,267.3 132.8,277.7 143.0,283.7 153.1,287.3 163.3,289.1 173.4,291.3 183.5,292.8 193.7,292.8 203.8,291.9 214.0,292.8 224.1,293.6 234.2,294.8 244.4,294.0 254.5,295.4 264.7,293.6 274.8,295.3 284.9,294.7 295.1,295.2 305.2,296.4 315.4,296.3 325.5,296.4 335.6,296.8 345.8,295.8 355.9,297.0 366.1,297.0 376.2,296.7 386.4,297.9 396.5,295.4 406.6,297.1 416.8,296.3 426.9,296.6 437.1,297.2 447.2,297.3 457.3,297.6 467.5,298.2 477.6,297.7 487.8,296.9 497.9,297.7 508.0,297.9 518.2,298.0 528.3,297.2 538.5,297.6 548.6,298.5 558.7,297.9 568.9,298.4 579.0,298.3 589.2,298.3 599.3,298.0 609.4,298.0 619.6,297.6 629.7,298.0 639.9,298.6 650.0,298.3" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="1" stroke-dasharray="4 2"/>
+<line x1="72.00" y1="302.00" x2="72.00" y2="305.00" stroke="#A2B3B8" />
+<text x="72" y="317" font-size="10" text-anchor="middle" fill="#173447">0</text>
+<line x1="216.50" y1="302.00" x2="216.50" y2="305.00" stroke="#A2B3B8" />
+<text x="216" y="317" font-size="10" text-anchor="middle" fill="#173447">171</text>
+<line x1="361.00" y1="302.00" x2="361.00" y2="305.00" stroke="#A2B3B8" />
+<text x="361" y="317" font-size="10" text-anchor="middle" fill="#173447">342</text>
+<line x1="505.50" y1="302.00" x2="505.50" y2="305.00" stroke="#A2B3B8" />
+<text x="506" y="317" font-size="10" text-anchor="middle" fill="#173447">513</text>
+<line x1="650.00" y1="302.00" x2="650.00" y2="305.00" stroke="#A2B3B8" />
+<text x="650" y="317" font-size="10" text-anchor="middle" fill="#173447">684</text>
+<text x="361" y="341" font-size="11" text-anchor="middle" fill="#173447">step</text>
+<text x="18" y="358" font-size="9" text-anchor="start" fill="#425966">Axes use individual scales. Numeric values are in history.csv.gz.</text>
+</g>
+</svg>

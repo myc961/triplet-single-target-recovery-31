@@ -1,0 +1,27 @@
+{
+  "perturbed": {
+    "commit": "12cf29f4410464c15c142c245b171eed2cca4971",
+    "z_v_dim": 105,
+    "z_i_dim": 407,
+    "hidden_dim": 256,
+    "n_layers": 3,
+    "slope": 0.2,
+    "anneal": true,
+    "max_epochs": 150,
+    "batch": 64,
+    "lr": 0.0001,
+    "clip": 0.5,
+    "warmup_pct": 0.25,
+    "beta_v_max": 0.001,
+    "beta_i_max": 0.001,
+    "align_max": 0.05,
+    "sparsity_max": 1e-06,
+    "selection_start_epoch": 46,
+    "patience": 20
+  },
+  "evaluation": {
+    "seed": 19101,
+    "particles": 2500,
+    "chunk": 50
+  }
+}

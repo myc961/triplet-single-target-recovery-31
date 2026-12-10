@@ -1,0 +1,53 @@
+{
+  "GSE90063": {
+    "geo": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90063",
+    "ncbi_taxonomy_id": 10090,
+    "files": [
+      {
+        "filename": "GSM2396857_dc_0hr.mtx.txt.gz",
+        "bytes": 126141088,
+        "sha256": "47f1d669401ce1d8bf8d29257a36c810074f1f6069fecde6df28606609faa8ab",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2396nnn/GSM2396857/suppl/GSM2396857_dc_0hr.mtx.txt.gz"
+      },
+      {
+        "filename": "GSM2396857_dc_0hr_cellnames.csv.gz",
+        "bytes": 220436,
+        "sha256": "d8f8733c397d032cb25749a0023ce48c0782a2be03befe2a96bbc266c4d0604a",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2396nnn/GSM2396857/suppl/GSM2396857_dc_0hr_cellnames.csv.gz"
+      },
+      {
+        "filename": "GSM2396857_dc_0hr_genenames.csv.gz",
+        "bytes": 178886,
+        "sha256": "c85a80f2883beaef4f04bd62d636c804cf828d453bc3cbb6b34eeca808dc7764",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2396nnn/GSM2396857/suppl/GSM2396857_dc_0hr_genenames.csv.gz"
+      },
+      {
+        "filename": "GSM2396857_dc_0hr_cbc_gbc_dict.csv.gz",
+        "bytes": 211051,
+        "sha256": "c52d5b1b44feb993ae8fef079a0c7be90cb9627736a6ce968b7eefd3074575ee",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2396nnn/GSM2396857/suppl/GSM2396857_dc_0hr_cbc_gbc_dict.csv.gz"
+      }
+    ],
+    "sample": "GSM2396857",
+    "sample_geo": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2396857",
+    "raw_cells": 33063,
+    "raw_genes": 17515
+  },
+  "GSE211862": {
+    "geo": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211862",
+    "ncbi_taxonomy_id": 10090,
+    "files": [
+      {
+        "filename": "GSE211862_ascl1_hnf1a_myod1_oct4_replicate1.h5ad.gz",
+        "bytes": 242301298,
+        "sha256": "0ee3d6692610c57266401aeb86d4bdc91a9638ae09e763246499d257ff7b0f56",
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE211nnn/GSE211862/suppl/GSE211862_ascl1_hnf1a_myod1_oct4_replicate1.h5ad.gz"
+      }
+    ],
+    "replicate": 1,
+    "capture": "MUC13774",
+    "raw_cells": 16631,
+    "raw_genes": 22597,
+    "uncompressed_h5ad_sha256": "dd19fe2a09b9600fc1e85a9e1c6021f9a16a2e4af7a655592c1844a4d9b6a48d"
+  }
+}

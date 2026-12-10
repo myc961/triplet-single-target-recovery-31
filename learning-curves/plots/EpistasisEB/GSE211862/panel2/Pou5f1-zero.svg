@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="366" viewBox="0 0 690 366" role="img">
+<title>EpistasisEB / GSE211862 / Triplet 2 / Pou5f1 / zero</title>
+<rect width="690" height="366" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="18" y="24" font-size="16" text-anchor="start" fill="#173447" font-weight="700">EpistasisEB / GSE211862 / Triplet 2 / Pou5f1 / zero</text>
+<text x="18" y="44" font-size="10" text-anchor="start" fill="#425966">Training objective logged during optimizer iterations.</text>
+<text x="72" y="65" font-size="12" text-anchor="start" fill="#173447" font-weight="700">training objective</text>
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#DCE5E7" />
+<text x="67" y="172" font-size="10" text-anchor="end" fill="#173447">0.000154</text>
+<line x1="72.00" y1="121.50" x2="650.00" y2="121.50" stroke="#DCE5E7" />
+<text x="67" y="126" font-size="10" text-anchor="end" fill="#173447">0.06623</text>
+<line x1="72.00" y1="75.00" x2="650.00" y2="75.00" stroke="#DCE5E7" />
+<text x="67" y="79" font-size="10" text-anchor="end" fill="#173447">0.1323</text>
+<line x1="72.00" y1="75.00" x2="72.00" y2="168.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#A2B3B8" />
+<polyline points="72.0,78.4 78.4,143.3 84.8,149.7 91.3,151.0 97.7,154.2 104.1,156.9 110.5,160.8 117.0,162.4 123.4,163.4 129.8,163.9 136.2,164.2 142.6,164.4 149.1,164.4 155.5,164.4 161.9,164.5 168.3,164.5 174.8,164.5 181.2,164.5 187.6,164.5 194.0,164.5 200.4,164.5 206.9,164.5 213.3,164.5 219.7,164.6 226.1,164.6 232.6,164.6 239.0,164.6 245.4,164.6 251.8,164.6 258.2,164.6 264.7,164.6 271.1,164.6 277.5,164.6 283.9,164.6 290.4,164.6 296.8,164.6 303.2,164.6 309.6,164.6 316.0,164.6 322.5,164.6 328.9,164.6 335.3,164.6 341.7,164.6 348.2,164.6 354.6,164.6 361.0,164.6 367.4,164.6 373.8,164.6 380.3,164.6 386.7,164.6 393.1,164.6 399.5,164.6 406.0,164.6 412.4,164.6 418.8,164.6 425.2,164.6 431.6,164.6 438.1,164.6 444.5,164.6 450.9,164.6 457.3,164.6 463.8,164.6 470.2,164.6 476.6,164.6 483.0,164.6 489.4,164.6 495.9,164.6 502.3,164.6 508.7,164.6 515.1,164.6 521.6,164.6 528.0,164.6 534.4,164.6 540.8,164.6 547.2,164.6 553.7,164.6 560.1,164.6 566.5,164.6 572.9,164.6 579.4,164.6 585.8,164.6 592.2,164.6 598.6,164.6 605.0,164.6 611.5,164.6 617.9,164.6 624.3,164.6 630.7,164.6 637.2,164.6 643.6,164.6 650.0,164.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="1"/>
+<line x1="72.00" y1="168.00" x2="72.00" y2="171.00" stroke="#A2B3B8" />
+<text x="72" y="183" font-size="10" text-anchor="middle" fill="#173447">1</text>
+<line x1="219.71" y1="168.00" x2="219.71" y2="171.00" stroke="#A2B3B8" />
+<text x="220" y="183" font-size="10" text-anchor="middle" fill="#173447">24</text>
+<line x1="361.00" y1="168.00" x2="361.00" y2="171.00" stroke="#A2B3B8" />
+<text x="361" y="183" font-size="10" text-anchor="middle" fill="#173447">46</text>
+<line x1="502.29" y1="168.00" x2="502.29" y2="171.00" stroke="#A2B3B8" />
+<text x="502" y="183" font-size="10" text-anchor="middle" fill="#173447">68</text>
+<line x1="650.00" y1="168.00" x2="650.00" y2="171.00" stroke="#A2B3B8" />
+<text x="650" y="183" font-size="10" text-anchor="middle" fill="#173447">91</text>
+<text x="72" y="199" font-size="12" text-anchor="start" fill="#173447" font-weight="700">Validation not logged during optimization</text>
+<text x="72" y="255" font-size="11" text-anchor="start" fill="#657783">No per-iteration validation measurements.</text>
+<text x="361" y="341" font-size="11" text-anchor="middle" fill="#173447">optimizer iteration</text>
+<text x="18" y="358" font-size="9" text-anchor="start" fill="#425966">Axes use individual scales. Numeric values are in history.csv.gz.</text>
+</g>
+</svg>

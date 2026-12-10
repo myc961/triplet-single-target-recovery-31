@@ -1,0 +1,16 @@
+-r requirements.txt
+anndata==0.10.8
+pytorch-lightning==2.6.0
+lightning==2.2.5
+torchmetrics==1.8.2
+pyro-ppl==1.9.1
+scvi-tools==1.1.6.post2
+scanpy==1.10.3
+mudata==0.2.4
+jax==0.4.26
+jaxlib==0.4.26
+flax==0.8.4
+optax==0.2.2
+numpyro==0.14.0
+chex==0.1.86
+orbax-checkpoint==0.5.16

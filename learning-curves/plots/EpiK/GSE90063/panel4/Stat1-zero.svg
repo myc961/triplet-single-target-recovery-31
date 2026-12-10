@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="366" viewBox="0 0 690 366" role="img">
+<title>EpiK / GSE90063 / Triplet 4 / Stat1 / zero</title>
+<rect width="690" height="366" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="18" y="24" font-size="16" text-anchor="start" fill="#173447" font-weight="700">EpiK / GSE90063 / Triplet 4 / Stat1 / zero</text>
+<text x="18" y="44" font-size="10" text-anchor="start" fill="#425966">Training objective logged during optimizer iterations. 7 separate traces.</text>
+<text x="72" y="65" font-size="12" text-anchor="start" fill="#173447" font-weight="700">training objective</text>
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#DCE5E7" />
+<text x="67" y="172" font-size="10" text-anchor="end" fill="#173447">2.344</text>
+<line x1="72.00" y1="121.50" x2="650.00" y2="121.50" stroke="#DCE5E7" />
+<text x="67" y="126" font-size="10" text-anchor="end" fill="#173447">3.394</text>
+<line x1="72.00" y1="75.00" x2="650.00" y2="75.00" stroke="#DCE5E7" />
+<text x="67" y="79" font-size="10" text-anchor="end" fill="#173447">4.444</text>
+<line x1="72.00" y1="75.00" x2="72.00" y2="168.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#A2B3B8" />
+<polyline points="72.0,84.2 124.5,89.7 177.1,92.9 229.6,93.9 282.2,94.1 334.7,94.2 387.3,94.2 439.8,94.2 492.4,94.2 544.9,94.2" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,157.4 124.5,160.4 177.1,162.6 229.6,164.5 282.2,164.5 334.7,164.5 387.3,164.6 439.8,164.6 492.4,164.6 544.9,164.6 597.5,164.6 650.0,164.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,85.2 124.5,89.1 177.1,95.9 229.6,98.4 282.2,98.8 334.7,98.8 387.3,98.8 439.8,98.8 492.4,98.8 544.9,98.8" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,78.4 124.5,87.0 177.1,89.0 229.6,89.0 282.2,89.4 334.7,89.4 387.3,89.4 439.8,89.4 492.4,89.4 544.9,89.4" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,90.0 124.5,92.6 177.1,97.5 229.6,100.5 282.2,101.0 334.7,101.2 387.3,101.2 439.8,101.2 492.4,101.2 544.9,101.2" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,78.5 124.5,82.7 177.1,88.7 229.6,89.4 282.2,89.5 334.7,89.5 387.3,89.5 439.8,89.5 492.4,89.5 544.9,89.5 597.5,89.5" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,82.1 124.5,84.6 177.1,90.9 229.6,92.5 282.2,92.7 334.7,92.7 387.3,92.8 439.8,92.8 492.4,92.8 544.9,92.8" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<line x1="72.00" y1="168.00" x2="72.00" y2="171.00" stroke="#A2B3B8" />
+<text x="72" y="183" font-size="10" text-anchor="middle" fill="#173447">1</text>
+<line x1="229.64" y1="168.00" x2="229.64" y2="171.00" stroke="#A2B3B8" />
+<text x="230" y="183" font-size="10" text-anchor="middle" fill="#173447">4</text>
+<line x1="334.73" y1="168.00" x2="334.73" y2="171.00" stroke="#A2B3B8" />
+<text x="335" y="183" font-size="10" text-anchor="middle" fill="#173447">6</text>
+<line x1="492.36" y1="168.00" x2="492.36" y2="171.00" stroke="#A2B3B8" />
+<text x="492" y="183" font-size="10" text-anchor="middle" fill="#173447">9</text>
+<line x1="650.00" y1="168.00" x2="650.00" y2="171.00" stroke="#A2B3B8" />
+<text x="650" y="183" font-size="10" text-anchor="middle" fill="#173447">12</text>
+<text x="72" y="199" font-size="12" text-anchor="start" fill="#173447" font-weight="700">Validation not logged during optimization</text>
+<text x="72" y="255" font-size="11" text-anchor="start" fill="#657783">No per-iteration validation measurements.</text>
+<text x="361" y="341" font-size="11" text-anchor="middle" fill="#173447">optimizer iteration</text>
+<text x="18" y="358" font-size="9" text-anchor="start" fill="#425966">Axes use individual scales. Numeric values are in history.csv.gz.</text>
+</g>
+</svg>

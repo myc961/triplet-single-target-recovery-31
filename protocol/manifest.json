@@ -1,0 +1,946 @@
+{
+  "panel1": {
+    "GSE211862_Ascl1": {
+      "row_hash": "ea28cfa259afbf519f3ee4512aeedea17b42baa20fc0355b24d741077ca093b7",
+      "genes": 2000,
+      "source_cells": 4478,
+      "hidden_all": 575,
+      "test": 172,
+      "pool": 403,
+      "added": 40,
+      "train_zero": 2729,
+      "train_few": 2769,
+      "val": 581,
+      "batch_count": 1,
+      "target": "Ascl1",
+      "atoms": [
+        "Ascl1",
+        "Myod1",
+        "Pou5f1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Ascl1+Myod1+Pou5f1": 665,
+        "Ascl1+Myod1": 645,
+        "Pou5f1": 639,
+        "control": 605,
+        "Ascl1": 575,
+        "Myod1": 472,
+        "Myod1+Pou5f1": 448,
+        "Ascl1+Pou5f1": 429
+      },
+      "sha256": {
+        "genes.tsv.gz": "073f745015f2a3eec6c16136c39e01b7f24a4a5cacae3566b67bbb9c4a2ddf1c",
+        "normalization.npz": "020cc66d3f2e6ded6410c5979dd3203af3d94516056bc5ee0a1c6a176e297647",
+        "qc.npy": "6394a9b6f16f80f940eb7fc3fc93b97f1f836b5294fb3cf97ee6d3f5b0f5f0e4",
+        "rows.npz": "ea28cfa259afbf519f3ee4512aeedea17b42baa20fc0355b24d741077ca093b7",
+        "source_genes.npy": "1ebd97ef37c1e2487df323070be44209d4944c932c8b7339fb6d9169e43dbdd4"
+      },
+      "cell_table_sha256": "5b9872bdce7aa5d29dc825ff35240fa13abe69ead626001d381c84a71f4381bc"
+    },
+    "GSE211862_Myod1": {
+      "row_hash": "c31c21c00baa660c81f38cec3e5fff814d053813c73621586e117e9b71d5d8d2",
+      "genes": 2000,
+      "source_cells": 4478,
+      "hidden_all": 472,
+      "test": 142,
+      "pool": 330,
+      "added": 33,
+      "train_zero": 2801,
+      "train_few": 2834,
+      "val": 597,
+      "batch_count": 1,
+      "target": "Myod1",
+      "atoms": [
+        "Ascl1",
+        "Myod1",
+        "Pou5f1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Ascl1+Myod1+Pou5f1": 665,
+        "Ascl1+Myod1": 645,
+        "Pou5f1": 639,
+        "control": 605,
+        "Ascl1": 575,
+        "Myod1": 472,
+        "Myod1+Pou5f1": 448,
+        "Ascl1+Pou5f1": 429
+      },
+      "sha256": {
+        "genes.tsv.gz": "47409135080c49ae671ef0bc0286704cb522fbd89f03b28f85cde12549875533",
+        "normalization.npz": "ad4000070b735a745c7b48b779d845e1913a6a0b53047381b37e45bf1909a13c",
+        "qc.npy": "4dcb63b7a9ae5db246d680e6ae30866c1ca62d2ad2719fd8650ba4bbf4fa35a7",
+        "rows.npz": "c31c21c00baa660c81f38cec3e5fff814d053813c73621586e117e9b71d5d8d2",
+        "source_genes.npy": "06fd8f9cf7ae19d1f260da5b232ec809fc03384f6b6d758ed5e7736c84eafd40"
+      },
+      "cell_table_sha256": "5b9872bdce7aa5d29dc825ff35240fa13abe69ead626001d381c84a71f4381bc"
+    },
+    "GSE211862_Pou5f1": {
+      "row_hash": "e779593a20054fd5cdfb87e07b1ff00afffc25e50a2aeefbcba3a501a9971014",
+      "genes": 2000,
+      "source_cells": 4478,
+      "hidden_all": 639,
+      "test": 192,
+      "pool": 447,
+      "added": 45,
+      "train_zero": 2684,
+      "train_few": 2729,
+      "val": 572,
+      "batch_count": 1,
+      "target": "Pou5f1",
+      "atoms": [
+        "Ascl1",
+        "Myod1",
+        "Pou5f1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Ascl1+Myod1+Pou5f1": 665,
+        "Ascl1+Myod1": 645,
+        "Pou5f1": 639,
+        "control": 605,
+        "Ascl1": 575,
+        "Myod1": 472,
+        "Myod1+Pou5f1": 448,
+        "Ascl1+Pou5f1": 429
+      },
+      "sha256": {
+        "genes.tsv.gz": "2bdae4010467cfe38f79fc988dc839bf846d28d1e17914f7e533447749d4d21c",
+        "normalization.npz": "5bdd23e30868824cc43b08669876371547f38b9b2f03a0a9117c6d3a93a0dd14",
+        "qc.npy": "1ee3fb07ba1c6ea14d81ca991db22d4016d7ccf65e3b7c9af9b67a14324c5250",
+        "rows.npz": "e779593a20054fd5cdfb87e07b1ff00afffc25e50a2aeefbcba3a501a9971014",
+        "source_genes.npy": "719aeb4e3420aca08665e8b61b498237c666965840abcf5412c3a9609ed73838"
+      },
+      "cell_table_sha256": "5b9872bdce7aa5d29dc825ff35240fa13abe69ead626001d381c84a71f4381bc"
+    },
+    "GSE90063_Nfkb1": {
+      "row_hash": "32ba93349388a386e0824fdf4f62325ccb718be168eee56fc83187f425893cb4",
+      "genes": 2000,
+      "source_cells": 7543,
+      "hidden_all": 2406,
+      "test": 726,
+      "pool": 1680,
+      "added": 165,
+      "train_zero": 3574,
+      "train_few": 3739,
+      "val": 745,
+      "batch_count": 7,
+      "target": "Nfkb1",
+      "atoms": [
+        "Nfkb1",
+        "Stat1",
+        "Stat3"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Stat3": 1174,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Nfkb1+Stat3": 282,
+        "Nfkb1+Stat1+Stat3": 230,
+        "Stat1+Stat3": 212
+      },
+      "sha256": {
+        "genes.tsv.gz": "dff81cc6991654c93dbdf69f6fe78d73a7960fb4f1492c0352414d6737052439",
+        "normalization.npz": "20a606bf16c272de7308310b181736d44aedb98708bdc6b6b442db53eb561c5a",
+        "qc.npy": "6797b201cfab317a88cc567df6f59c03c0bf02673719ec2c27f183646eda8159",
+        "rows.npz": "32ba93349388a386e0824fdf4f62325ccb718be168eee56fc83187f425893cb4",
+        "source_genes.npy": "50c4a129d5d1edb5c8eff12478d9d8964ad91430676412e4e9cc903ebfcd4ac6"
+      },
+      "cell_table_sha256": "6755964bfd1bb031a43487f681c4de0be28987a9ec313e208a6769321c39caec"
+    },
+    "GSE90063_Stat1": {
+      "row_hash": "01026ef946fb1fad4bdc90377629982bad50c410e5e524bffc0aac54669c5feb",
+      "genes": 2000,
+      "source_cells": 7543,
+      "hidden_all": 2175,
+      "test": 656,
+      "pool": 1519,
+      "added": 150,
+      "train_zero": 3735,
+      "train_few": 3885,
+      "val": 780,
+      "batch_count": 7,
+      "target": "Stat1",
+      "atoms": [
+        "Nfkb1",
+        "Stat1",
+        "Stat3"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Stat3": 1174,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Nfkb1+Stat3": 282,
+        "Nfkb1+Stat1+Stat3": 230,
+        "Stat1+Stat3": 212
+      },
+      "sha256": {
+        "genes.tsv.gz": "33f6be0899b1e3f437471c764e76f0bb64b39edf49f6b74ea9990b820459a238",
+        "normalization.npz": "0d950dc0cfdc171ec4e70e71e86b29523d7cbc234b2b7ae147590c46c8983730",
+        "qc.npy": "04d50ac26d21cbdc8c0102ef0091e9323022d9552aad4e550eb30b04517a7b5f",
+        "rows.npz": "01026ef946fb1fad4bdc90377629982bad50c410e5e524bffc0aac54669c5feb",
+        "source_genes.npy": "d841c48afcd35bc8990f36aceea577f52823e75c0c7558fa6bf4462917f5f0a1"
+      },
+      "cell_table_sha256": "6755964bfd1bb031a43487f681c4de0be28987a9ec313e208a6769321c39caec"
+    },
+    "GSE90063_Stat3": {
+      "row_hash": "820f6f0c4b6f067ccd31316e532e72c97ecdf4d77ee2582749b2c0151b6107bb",
+      "genes": 2000,
+      "source_cells": 7543,
+      "hidden_all": 1174,
+      "test": 355,
+      "pool": 819,
+      "added": 78,
+      "train_zero": 4435,
+      "train_few": 4513,
+      "val": 929,
+      "batch_count": 7,
+      "target": "Stat3",
+      "atoms": [
+        "Nfkb1",
+        "Stat1",
+        "Stat3"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Stat3": 1174,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Nfkb1+Stat3": 282,
+        "Nfkb1+Stat1+Stat3": 230,
+        "Stat1+Stat3": 212
+      },
+      "sha256": {
+        "genes.tsv.gz": "1d22f4195352266d475848b16115f6ba5c0fc581ec0e07e3942cf88cd614b529",
+        "normalization.npz": "f6ed8e879cf5109285dbeccbc14287ec847be86cbc90f020f8bfcc1c5c6cc699",
+        "qc.npy": "f7aecf0234d191a5c86b2e389b2a2b678a75897309c029762b476dd8a4b9d194",
+        "rows.npz": "820f6f0c4b6f067ccd31316e532e72c97ecdf4d77ee2582749b2c0151b6107bb",
+        "source_genes.npy": "52479d2c6da0480e7cfb45a9e097be1e2d0f26aac425989bf5a6bd4502f1b5c0"
+      },
+      "cell_table_sha256": "6755964bfd1bb031a43487f681c4de0be28987a9ec313e208a6769321c39caec"
+    }
+  },
+  "panel2": {
+    "GSE90063_Nfkb1": {
+      "row_hash": "fe1ae87e04997ade2dcbadc30888e0f03e2e3bb3d750d290635c4c039c0de4e2",
+      "genes": 2000,
+      "source_cells": 7528,
+      "hidden_all": 2406,
+      "test": 726,
+      "pool": 1680,
+      "added": 165,
+      "train_zero": 3562,
+      "train_few": 3727,
+      "val": 742,
+      "batch_count": 7,
+      "target": "Nfkb1",
+      "atoms": [
+        "Nfkb1",
+        "Rel",
+        "Stat1"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Rel": 1495,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Nfkb1+Rel": 175,
+        "Rel+Stat1": 160,
+        "Nfkb1+Rel+Stat1": 53
+      },
+      "sha256": {
+        "genes.tsv.gz": "760745eec3990285f9d6d44f2fbee8a14d0eee4ca99e85689e97bc7a4158cfbc",
+        "normalization.npz": "3450c78028f93d8e66c7b62b26bbd0b86b962fe4127de0e4a9c96e96b4c3e2de",
+        "qc.npy": "9d12d701e037823d4586e012ab4d7f11f05c0d2e782bc3207f6fe07ae6f38351",
+        "rows.npz": "fe1ae87e04997ade2dcbadc30888e0f03e2e3bb3d750d290635c4c039c0de4e2",
+        "source_genes.npy": "f6a2ae591e88224292a4a3cea77a13165cbf865d3c16fb29aa183af1eeb755b8"
+      },
+      "cell_table_sha256": "dc18ada61d09b14b788df645976af792235fd8edc14adfba24a0b18a2850bc9c"
+    },
+    "GSE90063_Rel": {
+      "row_hash": "e9e582a19a67b483bdf6d644000d13b4664de5e992052d07affd1ecfbe724a7b",
+      "genes": 2000,
+      "source_cells": 7528,
+      "hidden_all": 1495,
+      "test": 452,
+      "pool": 1043,
+      "added": 102,
+      "train_zero": 4199,
+      "train_few": 4301,
+      "val": 878,
+      "batch_count": 7,
+      "target": "Rel",
+      "atoms": [
+        "Nfkb1",
+        "Rel",
+        "Stat1"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Rel": 1495,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Nfkb1+Rel": 175,
+        "Rel+Stat1": 160,
+        "Nfkb1+Rel+Stat1": 53
+      },
+      "sha256": {
+        "genes.tsv.gz": "a1652120c8c92a7cf1f4ae8cd8bb8f009b4618bf4e0f15799422db66072898ef",
+        "normalization.npz": "0492659f644d3b0b9005290dee7fb288e85deb296bfc21759a240e397516e780",
+        "qc.npy": "337b598da5e802bc9880eb8e639c5a30ab59be0b534db9ef5b00e7d63ff8c3aa",
+        "rows.npz": "e9e582a19a67b483bdf6d644000d13b4664de5e992052d07affd1ecfbe724a7b",
+        "source_genes.npy": "ced4aa70733df2c98127e3e83a5b67740539970daaf4fb6453fcd3d2239ac824"
+      },
+      "cell_table_sha256": "dc18ada61d09b14b788df645976af792235fd8edc14adfba24a0b18a2850bc9c"
+    },
+    "GSE90063_Stat1": {
+      "row_hash": "9ba7739e349f4b5e0f1bdccef8443b5bedf65395f9ba6ac6ba4b44e4d22b8781",
+      "genes": 2000,
+      "source_cells": 7528,
+      "hidden_all": 2175,
+      "test": 656,
+      "pool": 1519,
+      "added": 150,
+      "train_zero": 3723,
+      "train_few": 3873,
+      "val": 777,
+      "batch_count": 7,
+      "target": "Stat1",
+      "atoms": [
+        "Nfkb1",
+        "Rel",
+        "Stat1"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Rel": 1495,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Nfkb1+Rel": 175,
+        "Rel+Stat1": 160,
+        "Nfkb1+Rel+Stat1": 53
+      },
+      "sha256": {
+        "genes.tsv.gz": "0faae939d3ca2f8d1e1c285947f760ed18256fb17432320b5aa4c4abcc8f5d0a",
+        "normalization.npz": "6693a3384e500342aef5f9cd4bffd712544c292a79a2b9efdaac4336dc8e792d",
+        "qc.npy": "e0f212be9c63a401b4b2ada8563ce692f0ccef5957a8154c09a55364398edc2b",
+        "rows.npz": "9ba7739e349f4b5e0f1bdccef8443b5bedf65395f9ba6ac6ba4b44e4d22b8781",
+        "source_genes.npy": "93fbc6979ef248af9fe7fb81c1a5709ad90e94d6c1feb46e4bfef80691ffd8b0"
+      },
+      "cell_table_sha256": "dc18ada61d09b14b788df645976af792235fd8edc14adfba24a0b18a2850bc9c"
+    },
+    "GSE211862_Ascl1": {
+      "row_hash": "7123c99cd496e7e5ca159d9039dcc52621c95832a086c6648c09d506c0ef7506",
+      "genes": 2000,
+      "source_cells": 4314,
+      "hidden_all": 575,
+      "test": 172,
+      "pool": 403,
+      "added": 40,
+      "train_zero": 2614,
+      "train_few": 2654,
+      "val": 557,
+      "batch_count": 1,
+      "target": "Ascl1",
+      "atoms": [
+        "Ascl1",
+        "Hnf1a",
+        "Pou5f1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Pou5f1": 639,
+        "Ascl1+Hnf1a+Pou5f1": 636,
+        "control": 605,
+        "Ascl1": 575,
+        "Hnf1a+Pou5f1": 514,
+        "Hnf1a": 504,
+        "Ascl1+Pou5f1": 429,
+        "Ascl1+Hnf1a": 412
+      },
+      "sha256": {
+        "genes.tsv.gz": "7da95f6f58a6e004d760a4248f0a9b07f0b1b0a60e69ad875f7951879ea658cc",
+        "normalization.npz": "b7b9249e24e57312922a416031a71e9e3fd980d74d8da2009ce15055cf5b8767",
+        "qc.npy": "064dc47394cb7248f16c258d4f2d5418fb785902c60ad8255eb91b1241c89389",
+        "rows.npz": "7123c99cd496e7e5ca159d9039dcc52621c95832a086c6648c09d506c0ef7506",
+        "source_genes.npy": "3c7fac7ff8299898ef7c9ac171d8a9492fc3d9492ce312e5473bab655ee19aa1"
+      },
+      "cell_table_sha256": "31b4dd1a13998778b87652c3f5d99f517fda256a372d669d97b5a40f4c22d26f"
+    },
+    "GSE211862_Hnf1a": {
+      "row_hash": "394d2a5af255bc6345074e96ca121a8ae2a3a5cd91aeb5529079013d1b11aef9",
+      "genes": 2000,
+      "source_cells": 4314,
+      "hidden_all": 504,
+      "test": 151,
+      "pool": 353,
+      "added": 35,
+      "train_zero": 2664,
+      "train_few": 2699,
+      "val": 568,
+      "batch_count": 1,
+      "target": "Hnf1a",
+      "atoms": [
+        "Ascl1",
+        "Hnf1a",
+        "Pou5f1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Pou5f1": 639,
+        "Ascl1+Hnf1a+Pou5f1": 636,
+        "control": 605,
+        "Ascl1": 575,
+        "Hnf1a+Pou5f1": 514,
+        "Hnf1a": 504,
+        "Ascl1+Pou5f1": 429,
+        "Ascl1+Hnf1a": 412
+      },
+      "sha256": {
+        "genes.tsv.gz": "8ee0763edef1911fbed22142d1e7e65dcee68b43c314959d2faf5ae64bec2150",
+        "normalization.npz": "5f0186fafa0d96d32c1905f295a3a30acb55b77f1dab479eac291a537adde187",
+        "qc.npy": "cd53faf8dce57a1f048fb7b73151660af69e47c98b1c23b50ee1d33930cb8334",
+        "rows.npz": "394d2a5af255bc6345074e96ca121a8ae2a3a5cd91aeb5529079013d1b11aef9",
+        "source_genes.npy": "617ea460382deec7cf1d2ef5f936a6077892e6b2857f027d2834ec313f77690e"
+      },
+      "cell_table_sha256": "31b4dd1a13998778b87652c3f5d99f517fda256a372d669d97b5a40f4c22d26f"
+    },
+    "GSE211862_Pou5f1": {
+      "row_hash": "32103a133df70d4d583883dc8941e6c22196dc030aa6b1377ca33a97c494bd07",
+      "genes": 2000,
+      "source_cells": 4314,
+      "hidden_all": 639,
+      "test": 192,
+      "pool": 447,
+      "added": 45,
+      "train_zero": 2569,
+      "train_few": 2614,
+      "val": 548,
+      "batch_count": 1,
+      "target": "Pou5f1",
+      "atoms": [
+        "Ascl1",
+        "Hnf1a",
+        "Pou5f1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Pou5f1": 639,
+        "Ascl1+Hnf1a+Pou5f1": 636,
+        "control": 605,
+        "Ascl1": 575,
+        "Hnf1a+Pou5f1": 514,
+        "Hnf1a": 504,
+        "Ascl1+Pou5f1": 429,
+        "Ascl1+Hnf1a": 412
+      },
+      "sha256": {
+        "genes.tsv.gz": "c5fccf181d969b0fc6e8597c32153bfa709c86f47ef946de4d7eddb93c4d5de6",
+        "normalization.npz": "7275af20e4e12974bab9bce6df232d312fbf6f693e650967e9be450918945f17",
+        "qc.npy": "abd99b40996fa94195d4b73003355f8234d691d644c7f857f925eebdc536de3f",
+        "rows.npz": "32103a133df70d4d583883dc8941e6c22196dc030aa6b1377ca33a97c494bd07",
+        "source_genes.npy": "7ce493fbf2f3c9c66b8921106c8feda3862a1377a03a592e8f3aa691a5d82d80"
+      },
+      "cell_table_sha256": "31b4dd1a13998778b87652c3f5d99f517fda256a372d669d97b5a40f4c22d26f"
+    }
+  },
+  "panel3": {
+    "GSE90063_Nfkb1": {
+      "row_hash": "3c3d2c800f0d180b40491f06c39901e3d31f7dc064e808a2cee0486903688f1d",
+      "genes": 2000,
+      "source_cells": 7031,
+      "hidden_all": 2406,
+      "test": 726,
+      "pool": 1680,
+      "added": 165,
+      "train_zero": 3215,
+      "train_few": 3380,
+      "val": 667,
+      "batch_count": 7,
+      "target": "Nfkb1",
+      "atoms": [
+        "Nfkb1",
+        "Spi1",
+        "Stat1"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Spi1": 1069,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Nfkb1+Spi1": 137,
+        "Spi1+Stat1": 133,
+        "Nfkb1+Spi1+Stat1": 47
+      },
+      "sha256": {
+        "genes.tsv.gz": "b760c733e7e0633fb66722f77d1f1cfe15f93cee6da3d9cc5c2b934bde4b1fd0",
+        "normalization.npz": "d74c807ff2a72ee4d8ae13902afb0056f8f771ded46636fa401ac47a8f4d263d",
+        "qc.npy": "80829295d0575748bbad08ae3add9deca213aba61ccb9150233ae4ac4b22d6ed",
+        "rows.npz": "3c3d2c800f0d180b40491f06c39901e3d31f7dc064e808a2cee0486903688f1d",
+        "source_genes.npy": "e1ca8185dd4682c2083811375178e90d5ec3167c5d4303e337ee3067c50e34a1"
+      },
+      "cell_table_sha256": "3ca43aa263ad877bca86591a99f311307958ad3a855c9dd6c89603d6b5fe3092"
+    },
+    "GSE90063_Spi1": {
+      "row_hash": "2b110f332b8b2713be7785224367d28ebf17decef7f7c80d830ba61f0e1bb149",
+      "genes": 2000,
+      "source_cells": 7031,
+      "hidden_all": 1069,
+      "test": 324,
+      "pool": 745,
+      "added": 72,
+      "train_zero": 4150,
+      "train_few": 4222,
+      "val": 867,
+      "batch_count": 7,
+      "target": "Spi1",
+      "atoms": [
+        "Nfkb1",
+        "Spi1",
+        "Stat1"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Spi1": 1069,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Nfkb1+Spi1": 137,
+        "Spi1+Stat1": 133,
+        "Nfkb1+Spi1+Stat1": 47
+      },
+      "sha256": {
+        "genes.tsv.gz": "0c4ee552435c894d3d305f4210b8006836fbb747b3837f260758ee2d56818972",
+        "normalization.npz": "82d4aec298b351a6227f587e974909ed254c14269151cfd6a37e0d39bbd073dc",
+        "qc.npy": "adfbc3263948b61a49e0822a13d3ae78710444cbf038b0befb0f407057af5a99",
+        "rows.npz": "2b110f332b8b2713be7785224367d28ebf17decef7f7c80d830ba61f0e1bb149",
+        "source_genes.npy": "30c2855138cd8a2f081210acfce63d3e16af711101cdd3efc86ebc4617174dc7"
+      },
+      "cell_table_sha256": "3ca43aa263ad877bca86591a99f311307958ad3a855c9dd6c89603d6b5fe3092"
+    },
+    "GSE90063_Stat1": {
+      "row_hash": "dcd97ffdd634193f4adffd3de7b837440c4afec0c194bcab1e1eb1148e3406f6",
+      "genes": 2000,
+      "source_cells": 7031,
+      "hidden_all": 2175,
+      "test": 656,
+      "pool": 1519,
+      "added": 150,
+      "train_zero": 3376,
+      "train_few": 3526,
+      "val": 702,
+      "batch_count": 7,
+      "target": "Stat1",
+      "atoms": [
+        "Nfkb1",
+        "Spi1",
+        "Stat1"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Spi1": 1069,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Nfkb1+Spi1": 137,
+        "Spi1+Stat1": 133,
+        "Nfkb1+Spi1+Stat1": 47
+      },
+      "sha256": {
+        "genes.tsv.gz": "be2b951f2109fec3231ef5d0a742b2355e57b91bd9150b140fd239759be20a0a",
+        "normalization.npz": "9f156a9b9f4a2d2074fa3622a6b857879b43043cf0c3de6dcee765f5b04d5c75",
+        "qc.npy": "33058bc549edc8254eca16283fa9f1fd0eda7cbf204630ddec359f1c70ac7b75",
+        "rows.npz": "dcd97ffdd634193f4adffd3de7b837440c4afec0c194bcab1e1eb1148e3406f6",
+        "source_genes.npy": "a94fc9e78d8342e0454d29e2ac3db6ad27c738eae4b9084093d3305f97e66d90"
+      },
+      "cell_table_sha256": "3ca43aa263ad877bca86591a99f311307958ad3a855c9dd6c89603d6b5fe3092"
+    },
+    "GSE211862_Hnf1a": {
+      "row_hash": "6b053cf55df59c2be36ca1c4344827d215cd0a7c2d250579a54819a10106112d",
+      "genes": 2000,
+      "source_cells": 4224,
+      "hidden_all": 504,
+      "test": 151,
+      "pool": 353,
+      "added": 35,
+      "train_zero": 2600,
+      "train_few": 2635,
+      "val": 555,
+      "batch_count": 1,
+      "target": "Hnf1a",
+      "atoms": [
+        "Hnf1a",
+        "Myod1",
+        "Pou5f1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Hnf1a+Myod1+Pou5f1": 687,
+        "Pou5f1": 639,
+        "control": 605,
+        "Hnf1a+Pou5f1": 514,
+        "Hnf1a": 504,
+        "Myod1": 472,
+        "Myod1+Pou5f1": 448,
+        "Hnf1a+Myod1": 355
+      },
+      "sha256": {
+        "genes.tsv.gz": "84f8c3d2ff7bb2b331e7cf7c0426c9cb216eb26df43a688c119be366903d9708",
+        "normalization.npz": "bdfa4afddc0402f69bc9fe733b4f9e1954352a2ea47b183ecd60fac3742787db",
+        "qc.npy": "d4476370e62507701315e1c1806bdd5195e4b6ce37f1d62df3a9ee43039096af",
+        "rows.npz": "6b053cf55df59c2be36ca1c4344827d215cd0a7c2d250579a54819a10106112d",
+        "source_genes.npy": "5b7007f96fc2a080fee731b265fb55819a75d4b9c526ed567dc8a925208d3778"
+      },
+      "cell_table_sha256": "3f2a2ac2ca72d7a48856a6733900723e09123112080f0f5606542157f6961f34"
+    },
+    "GSE211862_Myod1": {
+      "row_hash": "0db27f1332551edb79c104225e34b8560b574b495633891ed631aae5905f8cf0",
+      "genes": 2000,
+      "source_cells": 4224,
+      "hidden_all": 472,
+      "test": 142,
+      "pool": 330,
+      "added": 33,
+      "train_zero": 2622,
+      "train_few": 2655,
+      "val": 560,
+      "batch_count": 1,
+      "target": "Myod1",
+      "atoms": [
+        "Hnf1a",
+        "Myod1",
+        "Pou5f1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Hnf1a+Myod1+Pou5f1": 687,
+        "Pou5f1": 639,
+        "control": 605,
+        "Hnf1a+Pou5f1": 514,
+        "Hnf1a": 504,
+        "Myod1": 472,
+        "Myod1+Pou5f1": 448,
+        "Hnf1a+Myod1": 355
+      },
+      "sha256": {
+        "genes.tsv.gz": "e6ac80e59d9c747b2be0bfa827ec82aae49014e970a176f5f16af6d336cf5f52",
+        "normalization.npz": "6c9eed746fef673d134f1cffa299b40cf7f55853ee2f9dae1578c57400d3bf47",
+        "qc.npy": "b778daf874e957eb7b8810111e3a64987a5b59867fbb9b7a8cc50d1c1eb2b356",
+        "rows.npz": "0db27f1332551edb79c104225e34b8560b574b495633891ed631aae5905f8cf0",
+        "source_genes.npy": "f4e954bc5760b72dd02ff7c55ade6f9e681eda20c59c1552445112c8830dd33d"
+      },
+      "cell_table_sha256": "3f2a2ac2ca72d7a48856a6733900723e09123112080f0f5606542157f6961f34"
+    },
+    "GSE211862_Pou5f1": {
+      "row_hash": "1c0c369480399fca6ecc74ad36155e2dd1077550f91a1ba0ccd0a4371eb68eea",
+      "genes": 2000,
+      "source_cells": 4224,
+      "hidden_all": 639,
+      "test": 192,
+      "pool": 447,
+      "added": 45,
+      "train_zero": 2505,
+      "train_few": 2550,
+      "val": 535,
+      "batch_count": 1,
+      "target": "Pou5f1",
+      "atoms": [
+        "Hnf1a",
+        "Myod1",
+        "Pou5f1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Hnf1a+Myod1+Pou5f1": 687,
+        "Pou5f1": 639,
+        "control": 605,
+        "Hnf1a+Pou5f1": 514,
+        "Hnf1a": 504,
+        "Myod1": 472,
+        "Myod1+Pou5f1": 448,
+        "Hnf1a+Myod1": 355
+      },
+      "sha256": {
+        "genes.tsv.gz": "e288c543663dda345fa3dd113e8251e927b02a8fdb0cd4e8cb6d47dcc56fc218",
+        "normalization.npz": "c70dd8432922005ea0e9ded99df9d06d7e3a84826165265cf602a722de011652",
+        "qc.npy": "60fb7a257f71a874546b945d853f4cf071e32524b72c26e4839a31383c1455b7",
+        "rows.npz": "1c0c369480399fca6ecc74ad36155e2dd1077550f91a1ba0ccd0a4371eb68eea",
+        "source_genes.npy": "f60e5692c67fb077f3e49de63e78467c64068e31a0658df5671be6930f6bba7a"
+      },
+      "cell_table_sha256": "3f2a2ac2ca72d7a48856a6733900723e09123112080f0f5606542157f6961f34"
+    }
+  },
+  "panel4": {
+    "GSE90063_Maff": {
+      "row_hash": "3a4ee01230f94913b11ec51a9268b1189c646b882ee88ce8f92e414c5c45ff56",
+      "genes": 2000,
+      "source_cells": 6742,
+      "hidden_all": 824,
+      "test": 250,
+      "pool": 574,
+      "added": 53,
+      "train_zero": 4120,
+      "train_few": 4173,
+      "val": 860,
+      "batch_count": 7,
+      "target": "Maff",
+      "atoms": [
+        "Maff",
+        "Nfkb1",
+        "Stat1"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Maff": 824,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Maff+Nfkb1": 133,
+        "Maff+Stat1": 94,
+        "Maff+Nfkb1+Stat1": 46
+      },
+      "sha256": {
+        "genes.tsv.gz": "1a74172210844ff9aafc8b4250857647e28ac12c9cda9d1452e39bdfd08bcdf6",
+        "normalization.npz": "db7ade58d18a4490fc73918fe9e4ead9628ad7eb458e9e502ab121607e7bb899",
+        "qc.npy": "5cb8ab585df799232c06f3e20387df2ed811b57f92e9fd00bb28bc8563d2180a",
+        "rows.npz": "3a4ee01230f94913b11ec51a9268b1189c646b882ee88ce8f92e414c5c45ff56",
+        "source_genes.npy": "e8f6d1fc34921986034dcc8225fc4088ec1625b4d93b9fc1e2703db5acf2c7e8"
+      },
+      "cell_table_sha256": "5b4534cd3e0f9576e41e0780341f271e92aced9cb1e519b8aae81e887ae6324c"
+    },
+    "GSE90063_Nfkb1": {
+      "row_hash": "08a74814a65a8098d3ac533e81c7a29c599bdee43efe1832eed2ab29db095ad5",
+      "genes": 2000,
+      "source_cells": 6742,
+      "hidden_all": 2406,
+      "test": 726,
+      "pool": 1680,
+      "added": 165,
+      "train_zero": 3014,
+      "train_few": 3179,
+      "val": 622,
+      "batch_count": 7,
+      "target": "Nfkb1",
+      "atoms": [
+        "Maff",
+        "Nfkb1",
+        "Stat1"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Maff": 824,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Maff+Nfkb1": 133,
+        "Maff+Stat1": 94,
+        "Maff+Nfkb1+Stat1": 46
+      },
+      "sha256": {
+        "genes.tsv.gz": "d7b63088446fb18732b80c6ef9c8ce6f228713fd48698c2eb8b1a5271be48dca",
+        "normalization.npz": "a240471dcc95718231449bf35ed01c636404be24e73c214fc6842a435227a68b",
+        "qc.npy": "ab50eaf9aa9997a454526f61c269455915ca578bc93e3105795609f99ffa9c81",
+        "rows.npz": "08a74814a65a8098d3ac533e81c7a29c599bdee43efe1832eed2ab29db095ad5",
+        "source_genes.npy": "dc20e05f8da5c949dd318c2ce8b76223f6a53b3686606dea46c41195964ac41a"
+      },
+      "cell_table_sha256": "5b4534cd3e0f9576e41e0780341f271e92aced9cb1e519b8aae81e887ae6324c"
+    },
+    "GSE90063_Stat1": {
+      "row_hash": "769c1baa8bca4ae5d51e55c089449c235ae07cbe11235caecca62e339c7fc78c",
+      "genes": 2000,
+      "source_cells": 6742,
+      "hidden_all": 2175,
+      "test": 656,
+      "pool": 1519,
+      "added": 150,
+      "train_zero": 3175,
+      "train_few": 3325,
+      "val": 657,
+      "batch_count": 7,
+      "target": "Stat1",
+      "atoms": [
+        "Maff",
+        "Nfkb1",
+        "Stat1"
+      ],
+      "covariates": [
+        "batch"
+      ],
+      "condition_counts": {
+        "Nfkb1": 2406,
+        "Stat1": 2175,
+        "Maff": 824,
+        "control": 546,
+        "Nfkb1+Stat1": 518,
+        "Maff+Nfkb1": 133,
+        "Maff+Stat1": 94,
+        "Maff+Nfkb1+Stat1": 46
+      },
+      "sha256": {
+        "genes.tsv.gz": "60e4283d8770b5c79153bc8484e87fc1f9f175fb8a95740e1887a9b4472fd1ca",
+        "normalization.npz": "030f95affe8f436bac15d21e2973dff97fb09fd71f9a985892bce2b4c248d2d0",
+        "qc.npy": "2ceb01edd0c2cef4afbeaae1ad61b88ab977d6a027ffa050ac48de8830f9dd85",
+        "rows.npz": "769c1baa8bca4ae5d51e55c089449c235ae07cbe11235caecca62e339c7fc78c",
+        "source_genes.npy": "87989f9b40c2762eac24fd95ea65f3da60db10cf89ce85119a3c104321e0e8d7"
+      },
+      "cell_table_sha256": "5b4534cd3e0f9576e41e0780341f271e92aced9cb1e519b8aae81e887ae6324c"
+    },
+    "GSE211862_Ascl1": {
+      "row_hash": "f3ee1ad9adda8e1167486ff1adb683b360295d2e0f277d0beede75f04c720f09",
+      "genes": 2000,
+      "source_cells": 3911,
+      "hidden_all": 575,
+      "test": 172,
+      "pool": 403,
+      "added": 40,
+      "train_zero": 2332,
+      "train_few": 2372,
+      "val": 496,
+      "batch_count": 1,
+      "target": "Ascl1",
+      "atoms": [
+        "Ascl1",
+        "Hnf1a",
+        "Myod1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Ascl1+Myod1": 645,
+        "control": 605,
+        "Ascl1": 575,
+        "Hnf1a": 504,
+        "Myod1": 472,
+        "Ascl1+Hnf1a": 412,
+        "Hnf1a+Myod1": 355,
+        "Ascl1+Hnf1a+Myod1": 343
+      },
+      "sha256": {
+        "genes.tsv.gz": "de6d61f33eb61ec8e4230aba539de537483b7da25aec6b90157dd62703d78085",
+        "normalization.npz": "836268f06024238551642efa357fb400636ffde40d0eadc94075807173a939e4",
+        "qc.npy": "cbfe327154a6f6ce461d510a2b8f9fb7d8d435ba9a0f27e1f768002620f8d95b",
+        "rows.npz": "f3ee1ad9adda8e1167486ff1adb683b360295d2e0f277d0beede75f04c720f09",
+        "source_genes.npy": "6bfdedeaf4f3dd607de2853c1c5c379565530abbf6bd73f5d01855ddf4fd6ee5"
+      },
+      "cell_table_sha256": "a11634c816267975dc657e939c2580e7b398883d6b6d5176180acf979733fc50"
+    },
+    "GSE211862_Hnf1a": {
+      "row_hash": "48f13356a92a583b27f2f99ecfbfdaa95898c15d9de9ad018d13bac90f819a3d",
+      "genes": 2000,
+      "source_cells": 3911,
+      "hidden_all": 504,
+      "test": 151,
+      "pool": 353,
+      "added": 35,
+      "train_zero": 2382,
+      "train_few": 2417,
+      "val": 507,
+      "batch_count": 1,
+      "target": "Hnf1a",
+      "atoms": [
+        "Ascl1",
+        "Hnf1a",
+        "Myod1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Ascl1+Myod1": 645,
+        "control": 605,
+        "Ascl1": 575,
+        "Hnf1a": 504,
+        "Myod1": 472,
+        "Ascl1+Hnf1a": 412,
+        "Hnf1a+Myod1": 355,
+        "Ascl1+Hnf1a+Myod1": 343
+      },
+      "sha256": {
+        "genes.tsv.gz": "89863035751cf5949ab1a0aaab946f1c86f4b8fe4d40e58f4ac0dc4330d0ebe6",
+        "normalization.npz": "4b3590718714bc04a976d861886a524174b622a9e84728031054f8da62611477",
+        "qc.npy": "0d6beb9e3e2f4b3262b83e3fb4c32a7bad3233150df910f3a514daee3a26038f",
+        "rows.npz": "48f13356a92a583b27f2f99ecfbfdaa95898c15d9de9ad018d13bac90f819a3d",
+        "source_genes.npy": "97ade73839481b3c4cbbae6e4c74fdc053807bfc8ce1777edebea50643a809d8"
+      },
+      "cell_table_sha256": "a11634c816267975dc657e939c2580e7b398883d6b6d5176180acf979733fc50"
+    },
+    "GSE211862_Myod1": {
+      "row_hash": "668c195be174582bf9e9b12bbc29e04852609131add74c89d63400fde4464595",
+      "genes": 2000,
+      "source_cells": 3911,
+      "hidden_all": 472,
+      "test": 142,
+      "pool": 330,
+      "added": 33,
+      "train_zero": 2404,
+      "train_few": 2437,
+      "val": 512,
+      "batch_count": 1,
+      "target": "Myod1",
+      "atoms": [
+        "Ascl1",
+        "Hnf1a",
+        "Myod1"
+      ],
+      "covariates": [],
+      "condition_counts": {
+        "Ascl1+Myod1": 645,
+        "control": 605,
+        "Ascl1": 575,
+        "Hnf1a": 504,
+        "Myod1": 472,
+        "Ascl1+Hnf1a": 412,
+        "Hnf1a+Myod1": 355,
+        "Ascl1+Hnf1a+Myod1": 343
+      },
+      "sha256": {
+        "genes.tsv.gz": "c95a9f915f4099b6411b88eb33de2e13edd106b1e3ac2e85d95a5734b9f95887",
+        "normalization.npz": "337f352a67cb49c041200ca4b66abdffe3c2d5000001fc2cbb73480979e26d6a",
+        "qc.npy": "70d52306c89d271be8530542d2359060ecaf63bbaa7eac7ebafdaed0d9b9de11",
+        "rows.npz": "668c195be174582bf9e9b12bbc29e04852609131add74c89d63400fde4464595",
+        "source_genes.npy": "e60592b4765acd88f9a482f1ff95905f1600d92b417f229d83113a7e8a59ee5d"
+      },
+      "cell_table_sha256": "a11634c816267975dc657e939c2580e7b398883d6b6d5176180acf979733fc50"
+    }
+  }
+}

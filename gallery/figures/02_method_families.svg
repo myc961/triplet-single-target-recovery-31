@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="417.6pt" viewBox="0 0 864 417.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 417.6 
+L 864 417.6 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 47.29536 256.42728 
+L 193.48416 256.42728 
+Q 205.66656 256.42728 205.66656 250.85232 
+L 205.66656 179.492832 
+Q 205.66656 173.917872 193.48416 173.917872 
+L 47.29536 173.917872 
+Q 35.11296 173.917872 35.11296 179.492832 
+L 35.11296 250.85232 
+Q 35.11296 256.42728 47.29536 256.42728 
+z
+" clip-path="url(#p22f083a870)" style="fill: #eff4f6; stroke: #d4e4e9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 641.79648 256.42728 
+L 819.65952 256.42728 
+Q 831.84192 256.42728 831.84192 250.85232 
+L 831.84192 179.492832 
+Q 831.84192 173.917872 819.65952 173.917872 
+L 641.79648 173.917872 
+Q 629.61408 173.917872 629.61408 179.492832 
+L 629.61408 250.85232 
+Q 629.61408 256.42728 641.79648 256.42728 
+z
+" clip-path="url(#p22f083a870)" style="fill: #fbf0e9; stroke: #e9cdbe; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 272.26368 149.759712 
+L 564.64128 149.759712 
+Q 576.82368 149.759712 576.82368 144.184752 
+L 576.82368 111.849984 
+Q 576.82368 106.275024 564.64128 106.275024 
+L 272.26368 106.275024 
+Q 260.08128 106.275024 260.08128 111.849984 
+L 260.08128 144.184752 
+Q 260.08128 149.759712 272.26368 149.759712 
+z
+" clip-path="url(#p22f083a870)" style="fill: #e7f3f0; stroke: #bcddda; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 272.26368 207.367632 
+L 564.64128 207.367632 
+Q 576.82368 207.367632 576.82368 201.792672 
+L 576.82368 169.457904 
+Q 576.82368 163.882944 564.64128 163.882944 
+L 272.26368 163.882944 
+Q 260.08128 163.882944 260.08128 169.457904 
+L 260.08128 201.792672 
+Q 260.08128 207.367632 272.26368 207.367632 
+z
+" clip-path="url(#p22f083a870)" style="fill: #e7f3f0; stroke: #bcddda; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 272.26368 264.975552 
+L 564.64128 264.975552 
+Q 576.82368 264.975552 576.82368 259.400592 
+L 576.82368 227.065824 
+Q 576.82368 221.490864 564.64128 221.490864 
+L 272.26368 221.490864 
+Q 260.08128 221.490864 260.08128 227.065824 
+L 260.08128 259.400592 
+Q 260.08128 264.975552 272.26368 264.975552 
+z
+" clip-path="url(#p22f083a870)" style="fill: #e7f3f0; stroke: #bcddda; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 272.26368 322.583472 
+L 564.64128 322.583472 
+Q 576.82368 322.583472 576.82368 317.008512 
+L 576.82368 284.673744 
+Q 576.82368 279.098784 564.64128 279.098784 
+L 272.26368 279.098784 
+Q 260.08128 279.098784 260.08128 284.673744 
+L 260.08128 317.008512 
+Q 260.08128 322.583472 272.26368 322.583472 
+z
+" clip-path="url(#p22f083a870)" style="fill: #e7f3f0; stroke: #bcddda; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #183648; font: 700 24px 'DejaVu Sans'; text-anchor: start" x="38.3616" y="47.94849" transform="rotate(-0 38.3616 47.94849)">Four modeling routes to the same query</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #506777; font: 11.3px 'DejaVu Sans'; text-anchor: start" x="38.3616" y="71.004906" transform="rotate(-0 38.3616 71.004906)">Examples of the method families used in the release. Training uses only the designated fitting partition.</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #183648; font: 10.8px 'DejaVu Sans'" transform="translate(64.517479 211.285251)">Measured conditions</text>
+    <text style="fill: #183648; font: 10.8px 'DejaVu Sans'" transform="translate(60.145166 225.020151)">with matched controls</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #183648; font: 10.8px 'DejaVu Sans'" transform="translate(692.331469 204.417801)">Query A alone</text>
+    <text style="fill: #183648; font: 10.8px 'DejaVu Sans'" transform="translate(652.082063 218.152701)">Score predicted vs. observed</text>
+    <text style="fill: #183648; font: 10.8px 'DejaVu Sans'" transform="translate(676.311188 231.887601)">single-target effects</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #183648; font: 10px 'DejaVu Sans'" transform="translate(342.430605 124.417993)">Generative expression models</text>
+    <text style="fill: #183648; font: 10px 'DejaVu Sans'" transform="translate(333.301699 137.135493)">SAMS-VAE · CRADLE-VAE · CellCap</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 206.715121 213.471301 
+Q 232.466869 171.689463 257.514677 131.049758 
+" style="fill: none; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 253.713341 133.405569 
+L 257.514677 131.049758 
+L 257.118524 135.504314 
+z
+" style="fill: #506777; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 578.988069 129.674205 
+Q 603.218506 156.032994 626.540976 181.40406 
+" style="fill: none; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 625.306348 177.105724 
+L 626.540976 181.40406 
+L 622.36153 179.812761 
+z
+" style="fill: #506777; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="fill: #183648; font: 10px 'DejaVu Sans'" transform="translate(342.387636 182.025913)">Models of target combinations</text>
+    <text style="fill: #183648; font: 10px 'DejaVu Sans'" transform="translate(294.049355 194.743413)">LatentAdditive · Set Transformer · Janossy Pooling</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 207.423431 214.210228 
+Q 232.468152 200.491677 256.336195 187.417665 
+" style="fill: none; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 251.8672 187.585223 
+L 256.336195 187.417665 
+L 253.788844 191.093397 
+z
+" style="fill: #506777; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 579.512721 186.500426 
+Q 603.217204 195.20617 625.662294 203.449388 
+" style="fill: none; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 622.597005 200.193009 
+L 625.662294 203.449388 
+L 621.218017 203.947792 
+z
+" style="fill: #506777; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="fill: #183648; font: 10px 'DejaVu Sans'" transform="translate(334.662636 239.633833)">Regression and sequence models</text>
+    <text style="fill: #183648; font: 10px 'DejaVu Sans'" transform="translate(362.37123 252.351333)">TabR · BITS · Mamba-2</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 207.436518 216.105275 
+Q 232.46859 229.296203 256.313735 241.861667 
+" style="fill: none; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 253.707391 238.227528 
+L 256.313735 241.861667 
+L 251.842617 241.766259 
+z
+" style="fill: #506777; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 579.518967 242.753703 
+Q 603.217438 234.380681 625.650903 226.454604 
+" style="fill: none; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 621.213117 225.901379 
+L 625.650903 226.454604 
+L 622.545651 229.672897 
+z
+" style="fill: #506777; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="fill: #183648; font: 10px 'DejaVu Sans'" transform="translate(338.500136 297.241753)">Graph and missing-data models</text>
+    <text style="fill: #183648; font: 10px 'DejaVu Sans'" transform="translate(339.166542 309.959253)">Polynormer · ReMasker · TabINR</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 206.724936 216.86776 
+Q 232.467064 258.098525 257.498662 298.191245 
+" style="fill: none; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 257.076768 293.739054 
+L 257.498662 298.191245 
+L 253.683773 295.857446 
+z
+" style="fill: #506777; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 579.00056 299.561399 
+Q 603.218842 273.553598 626.522822 248.527657 
+" style="fill: none; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 622.333227 250.092041 
+L 626.522822 248.527657 
+L 625.260572 252.817963 
+z
+" style="fill: #506777; stroke: #506777; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="fill: #506777; font: 10.4px 'DejaVu Sans'; text-anchor: middle" x="436.32" y="344.139984" transform="rotate(-0 436.32 344.139984)">Model selection uses validation data. The held-out target-only cells are reserved for scoring.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p22f083a870">
+   <rect x="30.24" y="16.704" width="812.16" height="371.664"/>
+  </clipPath>
+ </defs>
+</svg>

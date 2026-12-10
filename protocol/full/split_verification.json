@@ -1,0 +1,10 @@
+{
+  "folds": 24,
+  "unique_cells": 19838,
+  "conditions_per_panel": 8,
+  "genes_per_fold": 2000,
+  "consistent_across_panels": true,
+  "train_validation_test_disjoint": true,
+  "max_condition_count_rounding_error_at_most_one": true,
+  "test_truth_verified": true
+}

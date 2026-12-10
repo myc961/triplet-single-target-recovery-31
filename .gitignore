@@ -1,0 +1,16 @@
+/work/
+/upstream/
+/training/experiments/*/data/
+/training/experiments/*/heldout/
+**/cache/
+**/runs/
+**/fits/
+**/predictions/
+**/upstreams_local.json
+**/__pycache__/
+*.pyc
+*.ckpt
+*.pt
+*.pth
+.env
+

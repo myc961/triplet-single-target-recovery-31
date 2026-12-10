@@ -1,0 +1,42 @@
+{
+  "JanossyPooling": [
+    "PurdueMINDS/JanossyPooling",
+    "58e398d492be96c231a3f8c6684b519302c5c3d6"
+  ],
+  "SetTransformer": [
+    "juho-lee/set_transformer",
+    "73432c640ac78140496d6738416c54d32c686d65"
+  ],
+  "LatentAdditive": [
+    "altoslabs/perturbench",
+    "c84038bc1ea409aa54f3832cfa6f34f5059adf0c"
+  ],
+  "Scouter": [
+    "PancakeZoy/scouter",
+    "fe2a73bdda02c9ec639bd55dabe758da2f7ff335"
+  ],
+  "scLAMBDA": [
+    "gefeiwang/scLAMBDA",
+    "a5be849797eb26e098c7002b819a5261f51dbead"
+  ],
+  "CellCap": [
+    "broadinstitute/CellCap",
+    "052366711ca39bc1521ff6f1a2ce15ac22abf4e2"
+  ],
+  "scDisInFact": [
+    "ZhangLabGT/scDisInFact",
+    "9466ecf257d923f879cb39712c530d24826d88bc"
+  ],
+  "SAMS-VAE": [
+    "insitro/sams-vae",
+    "10d781c9595b38e434f00b5670c1deb15ffaf632"
+  ],
+  "CRADLE-VAE": [
+    "dmis-lab/CRADLE-VAE",
+    "e269dde72944d89e999da57d7a33666fd522bbfa"
+  ],
+  "PerturbedVAE": [
+    "week3ndzZ/PerturbedVAE",
+    "12cf29f4410464c15c142c245b171eed2cca4971"
+  ]
+}

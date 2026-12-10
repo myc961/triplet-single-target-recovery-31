@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="366" viewBox="0 0 690 366" role="img">
+<title>EpiK / GSE90063 / Triplet 1 / Nfkb1 / zero</title>
+<rect width="690" height="366" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="18" y="24" font-size="16" text-anchor="start" fill="#173447" font-weight="700">EpiK / GSE90063 / Triplet 1 / Nfkb1 / zero</text>
+<text x="18" y="44" font-size="10" text-anchor="start" fill="#425966">Training objective logged during optimizer iterations. 7 separate traces.</text>
+<text x="72" y="65" font-size="12" text-anchor="start" fill="#173447" font-weight="700">training objective</text>
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#DCE5E7" />
+<text x="67" y="172" font-size="10" text-anchor="end" fill="#173447">3.758</text>
+<line x1="72.00" y1="121.50" x2="650.00" y2="121.50" stroke="#DCE5E7" />
+<text x="67" y="126" font-size="10" text-anchor="end" fill="#173447">4.018</text>
+<line x1="72.00" y1="75.00" x2="650.00" y2="75.00" stroke="#DCE5E7" />
+<text x="67" y="79" font-size="10" text-anchor="end" fill="#173447">4.278</text>
+<line x1="72.00" y1="75.00" x2="72.00" y2="168.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#A2B3B8" />
+<polyline points="72.0,97.7 124.5,117.0 177.1,124.2 229.6,133.1 282.2,139.0 334.7,140.5 387.3,140.6 439.8,140.6 492.4,140.7 544.9,140.7 597.5,140.7 650.0,140.7" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,83.0 124.5,108.1 177.1,123.2 229.6,137.0 282.2,145.1 334.7,145.8 387.3,145.8 439.8,145.8 492.4,145.8 544.9,145.8 597.5,145.8 650.0,145.8" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,116.3 124.5,144.1 177.1,150.1 229.6,154.1 282.2,158.6 334.7,161.0 387.3,161.3 439.8,161.3 492.4,161.3 544.9,161.3 597.5,161.3 650.0,161.3" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,91.9 124.5,115.8 177.1,123.3 229.6,130.5 282.2,136.6 334.7,138.7 387.3,138.8 439.8,138.8 492.4,138.8 544.9,138.8 597.5,138.8" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,91.0 124.5,122.4 177.1,137.4 229.6,152.3 282.2,161.5 334.7,163.1 387.3,163.1 439.8,163.1 492.4,163.1 544.9,163.1 597.5,163.1" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,78.4 124.5,106.5 177.1,122.2 229.6,137.0 282.2,146.5 334.7,147.8 387.3,147.8 439.8,147.8 492.4,147.8 544.9,147.8" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,100.1 124.5,129.3 177.1,140.8 229.6,153.6 282.2,162.5 334.7,164.1 387.3,164.3 439.8,164.5 492.4,164.6 544.9,164.6 597.5,164.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<line x1="72.00" y1="168.00" x2="72.00" y2="171.00" stroke="#A2B3B8" />
+<text x="72" y="183" font-size="10" text-anchor="middle" fill="#173447">1</text>
+<line x1="229.64" y1="168.00" x2="229.64" y2="171.00" stroke="#A2B3B8" />
+<text x="230" y="183" font-size="10" text-anchor="middle" fill="#173447">4</text>
+<line x1="334.73" y1="168.00" x2="334.73" y2="171.00" stroke="#A2B3B8" />
+<text x="335" y="183" font-size="10" text-anchor="middle" fill="#173447">6</text>
+<line x1="492.36" y1="168.00" x2="492.36" y2="171.00" stroke="#A2B3B8" />
+<text x="492" y="183" font-size="10" text-anchor="middle" fill="#173447">9</text>
+<line x1="650.00" y1="168.00" x2="650.00" y2="171.00" stroke="#A2B3B8" />
+<text x="650" y="183" font-size="10" text-anchor="middle" fill="#173447">12</text>
+<text x="72" y="199" font-size="12" text-anchor="start" fill="#173447" font-weight="700">Validation not logged during optimization</text>
+<text x="72" y="255" font-size="11" text-anchor="start" fill="#657783">No per-iteration validation measurements.</text>
+<text x="361" y="341" font-size="11" text-anchor="middle" fill="#173447">optimizer iteration</text>
+<text x="18" y="358" font-size="9" text-anchor="start" fill="#425966">Axes use individual scales. Numeric values are in history.csv.gz.</text>
+</g>
+</svg>

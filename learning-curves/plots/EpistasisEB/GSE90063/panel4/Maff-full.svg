@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="366" viewBox="0 0 690 366" role="img">
+<title>EpistasisEB / GSE90063 / Triplet 4 / Maff / full</title>
+<rect width="690" height="366" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="18" y="24" font-size="16" text-anchor="start" fill="#173447" font-weight="700">EpistasisEB / GSE90063 / Triplet 4 / Maff / full</text>
+<text x="18" y="44" font-size="10" text-anchor="start" fill="#425966">Training objective logged during optimizer iterations. 7 separate traces.</text>
+<text x="72" y="65" font-size="12" text-anchor="start" fill="#173447" font-weight="700">training objective</text>
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#DCE5E7" />
+<text x="67" y="172" font-size="10" text-anchor="end" fill="#173447">0.1297</text>
+<line x1="72.00" y1="121.50" x2="650.00" y2="121.50" stroke="#DCE5E7" />
+<text x="67" y="126" font-size="10" text-anchor="end" fill="#173447">0.3247</text>
+<line x1="72.00" y1="75.00" x2="650.00" y2="75.00" stroke="#DCE5E7" />
+<text x="67" y="79" font-size="10" text-anchor="end" fill="#173447">0.5197</text>
+<line x1="72.00" y1="75.00" x2="72.00" y2="168.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#A2B3B8" />
+<polyline points="72.0,106.2 106.0,132.8 140.0,142.5 174.0,150.0 208.0,154.0 242.0,156.1 276.0,157.2 310.0,157.8 344.0,158.1 378.0,158.3 412.0,158.3 446.0,158.4 480.0,158.4 514.0,158.4 548.0,158.4 582.0,158.4 616.0,158.4 650.0,158.4" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,98.1 106.0,126.5 140.0,136.9 174.0,144.8 208.0,148.9 242.0,151.2 276.0,152.4 310.0,153.0 344.0,153.3 378.0,153.5 412.0,153.5 446.0,153.6 480.0,153.6 514.0,153.6 548.0,153.6 582.0,153.6 616.0,153.6 650.0,153.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,113.8 106.0,139.6 140.0,149.0 174.0,156.1 208.0,159.9 242.0,162.0 276.0,163.1 310.0,163.7 344.0,164.0 378.0,164.1 412.0,164.2 446.0,164.2 480.0,164.2 514.0,164.3 548.0,164.3 582.0,164.3 616.0,164.3 650.0,164.3" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,108.8 106.0,135.0 140.0,144.6 174.0,152.0 208.0,155.9 242.0,158.0 276.0,159.1 310.0,159.7 344.0,160.0 378.0,160.1 412.0,160.2 446.0,160.3 480.0,160.3 514.0,160.3 548.0,160.3 582.0,160.3 616.0,160.3 650.0,160.3" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,114.2 106.0,139.9 140.0,149.3 174.0,156.4 208.0,160.2 242.0,162.3 276.0,163.4 310.0,164.0 344.0,164.3 378.0,164.4 412.0,164.5 446.0,164.5 480.0,164.5 514.0,164.5 548.0,164.6 582.0,164.6 616.0,164.6 650.0,164.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,78.4 106.0,109.6 140.0,121.3 174.0,130.0 208.0,134.6 242.0,137.0 276.0,138.3 310.0,138.9 344.0,139.3 378.0,139.4 412.0,139.5 446.0,139.5 480.0,139.6 514.0,139.6 548.0,139.6 582.0,139.6 616.0,139.6 650.0,139.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<polyline points="72.0,109.2 106.0,135.9 140.0,145.6 174.0,153.0 208.0,156.9 242.0,159.1 276.0,160.2 310.0,160.8 344.0,161.1 378.0,161.2 412.0,161.3 446.0,161.4 480.0,161.4 514.0,161.4 548.0,161.4 582.0,161.4 616.0,161.4 650.0,161.4" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.52"/>
+<line x1="72.00" y1="168.00" x2="72.00" y2="171.00" stroke="#A2B3B8" />
+<text x="72" y="183" font-size="10" text-anchor="middle" fill="#173447">1</text>
+<line x1="208.00" y1="168.00" x2="208.00" y2="171.00" stroke="#A2B3B8" />
+<text x="208" y="183" font-size="10" text-anchor="middle" fill="#173447">5</text>
+<line x1="378.00" y1="168.00" x2="378.00" y2="171.00" stroke="#A2B3B8" />
+<text x="378" y="183" font-size="10" text-anchor="middle" fill="#173447">10</text>
+<line x1="514.00" y1="168.00" x2="514.00" y2="171.00" stroke="#A2B3B8" />
+<text x="514" y="183" font-size="10" text-anchor="middle" fill="#173447">14</text>
+<line x1="650.00" y1="168.00" x2="650.00" y2="171.00" stroke="#A2B3B8" />
+<text x="650" y="183" font-size="10" text-anchor="middle" fill="#173447">18</text>
+<text x="72" y="199" font-size="12" text-anchor="start" fill="#173447" font-weight="700">Validation not logged during optimization</text>
+<text x="72" y="255" font-size="11" text-anchor="start" fill="#657783">No per-iteration validation measurements.</text>
+<text x="361" y="341" font-size="11" text-anchor="middle" fill="#173447">optimizer iteration</text>
+<text x="18" y="358" font-size="9" text-anchor="start" fill="#425966">Axes use individual scales. Numeric values are in history.csv.gz.</text>
+</g>
+</svg>

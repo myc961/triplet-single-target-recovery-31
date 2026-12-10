@@ -1,0 +1,34 @@
+{
+  "sams": {
+    "model": {
+      "n_latent": 200,
+      "n_genes": 2000,
+      "hidden": 400,
+      "embedding_layers": 4,
+      "mask_prior": 0.01,
+      "likelihood": "library_nb"
+    },
+    "author_commit": "10d781c9595b38e434f00b5670c1deb15ffaf632"
+  },
+  "cradle": {
+    "cradle": {
+      "commit": "e269dde72944d89e999da57d7a33666fd522bbfa",
+      "latent": 200,
+      "hidden": 400,
+      "embedding_layers": 4,
+      "mask_prior": 0.01,
+      "batch": 128,
+      "particles": 5,
+      "lr": 0.0003,
+      "weight_decay": 1e-06,
+      "beta": 0.5,
+      "clip": 100
+    },
+    "evaluation": {
+      "particles": 2500,
+      "chunk": 50,
+      "seed": 19101,
+      "cradle_library": 10000
+    }
+  }
+}

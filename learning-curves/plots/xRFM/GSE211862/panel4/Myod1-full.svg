@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="366" viewBox="0 0 690 366" role="img">
+<title>xRFM / GSE211862 / Triplet 4 / Myod1 / full</title>
+<rect width="690" height="366" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="18" y="24" font-size="16" text-anchor="start" fill="#173447" font-weight="700">xRFM / GSE211862 / Triplet 4 / Myod1 / full</text>
+<text x="18" y="44" font-size="10" text-anchor="start" fill="#425966">Independent local kernel fits; final evaluations are in the CSV. 16 separate traces.</text>
+<text x="72" y="65" font-size="12" text-anchor="start" fill="#173447" font-weight="700">train mse</text>
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#DCE5E7" />
+<text x="67" y="172" font-size="10" text-anchor="end" fill="#173447">0.006118</text>
+<line x1="72.00" y1="121.50" x2="650.00" y2="121.50" stroke="#DCE5E7" />
+<text x="67" y="126" font-size="10" text-anchor="end" fill="#173447">0.01607</text>
+<line x1="72.00" y1="75.00" x2="650.00" y2="75.00" stroke="#DCE5E7" />
+<text x="67" y="79" font-size="10" text-anchor="end" fill="#173447">0.02602</text>
+<line x1="72.00" y1="75.00" x2="72.00" y2="168.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="168.00" x2="650.00" y2="168.00" stroke="#A2B3B8" />
+<polyline points="72.0,101.2 361.0,91.2 650.0,78.4" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,111.5 361.0,106.3 650.0,100.5" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,161.2 361.0,158.0 650.0,155.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,164.6 361.0,163.0 650.0,161.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,150.2 361.0,146.8 650.0,144.0" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,135.8 361.0,135.3 650.0,134.4" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,162.1 361.0,159.5 650.0,157.7" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,161.6 361.0,158.8 650.0,157.0" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,146.2 361.0,141.7 650.0,138.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,147.6 361.0,142.2 650.0,138.9" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,128.8 361.0,127.4 650.0,125.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,150.9 361.0,150.0 650.0,148.6" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,136.3 361.0,135.0 650.0,130.7" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,107.7 361.0,100.6 650.0,96.5" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,128.2 361.0,124.2 650.0,120.7" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,109.7 361.0,97.5 650.0,89.4" fill="none" stroke="#11675E" stroke-width="1.5" opacity="0.1"/>
+<polyline points="72.0,141.2 361.0,138.5 650.0,136.5" fill="none" stroke="#11675E" stroke-width="2.8"/>
+<line x1="72.00" y1="168.00" x2="72.00" y2="171.00" stroke="#A2B3B8" />
+<text x="72" y="183" font-size="10" text-anchor="middle" fill="#173447">0</text>
+<line x1="361.00" y1="168.00" x2="361.00" y2="171.00" stroke="#A2B3B8" />
+<text x="361" y="183" font-size="10" text-anchor="middle" fill="#173447">1</text>
+<line x1="650.00" y1="168.00" x2="650.00" y2="171.00" stroke="#A2B3B8" />
+<text x="650" y="183" font-size="10" text-anchor="middle" fill="#173447">2</text>
+<text x="72" y="199" font-size="12" text-anchor="start" fill="#173447" font-weight="700">Validation MSE</text>
+<line x1="72.00" y1="302.00" x2="650.00" y2="302.00" stroke="#DCE5E7" />
+<text x="67" y="306" font-size="10" text-anchor="end" fill="#173447">0.01187</text>
+<line x1="72.00" y1="255.50" x2="650.00" y2="255.50" stroke="#DCE5E7" />
+<text x="67" y="260" font-size="10" text-anchor="end" fill="#173447">0.02204</text>
+<line x1="72.00" y1="209.00" x2="650.00" y2="209.00" stroke="#DCE5E7" />
+<text x="67" y="213" font-size="10" text-anchor="end" fill="#173447">0.03222</text>
+<line x1="72.00" y1="209.00" x2="72.00" y2="302.00" stroke="#A2B3B8" />
+<line x1="72.00" y1="302.00" x2="650.00" y2="302.00" stroke="#A2B3B8" />
+<polyline points="72.0,231.8 361.0,223.6 650.0,212.4" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,227.8 361.0,222.6 650.0,216.7" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,294.8 361.0,292.0 650.0,290.2" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,289.2 361.0,288.0 650.0,287.0" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,272.9 361.0,269.8 650.0,267.4" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,262.9 361.0,262.1 650.0,261.1" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,295.9 361.0,293.6 650.0,292.1" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,298.6 361.0,296.5 650.0,295.3" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,278.9 361.0,274.8 650.0,272.1" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,273.2 361.0,267.1 650.0,263.5" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,249.2 361.0,248.3 650.0,246.9" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,269.1 361.0,268.5 650.0,267.5" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,266.6 361.0,266.1 650.0,262.7" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,233.4 361.0,227.5 650.0,223.8" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,247.5 361.0,244.0 650.0,240.9" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,248.4 361.0,238.1 650.0,230.8" fill="none" stroke="#9A461F" stroke-width="1.5" opacity="0.1" stroke-dasharray="4 2"/>
+<polyline points="72.0,267.8 361.0,266.6 650.0,263.1" fill="none" stroke="#9A461F" stroke-width="2.8"/>
+<line x1="72.00" y1="302.00" x2="72.00" y2="305.00" stroke="#A2B3B8" />
+<text x="72" y="317" font-size="10" text-anchor="middle" fill="#173447">0</text>
+<line x1="361.00" y1="302.00" x2="361.00" y2="305.00" stroke="#A2B3B8" />
+<text x="361" y="317" font-size="10" text-anchor="middle" fill="#173447">1</text>
+<line x1="650.00" y1="302.00" x2="650.00" y2="305.00" stroke="#A2B3B8" />
+<text x="650" y="317" font-size="10" text-anchor="middle" fill="#173447">2</text>
+<text x="361" y="341" font-size="11" text-anchor="middle" fill="#173447">local RFM iteration</text>
+<text x="18" y="358" font-size="9" text-anchor="start" fill="#425966">Thick line: median of observed local fits at each iteration. Individual values are in history.csv.gz.</text>
+</g>
+</svg>
