@@ -13,6 +13,7 @@ import numpy as np
 HOME=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(HOME/"results"))
 from verify_scores import rows, score
+from build_tables import pearson_leaders
 
 FIGURES=HOME/"gallery/figures"
 INK="#183648"
@@ -188,10 +189,45 @@ def r2_tradeoffs():
              fontsize=8.8,color=MUTED)
     return fig
 
+def dataset_benchmark():
+    """Compare the observed leader and baseline inside each dataset and budget."""
+    scores = {key: (float(row["ate_pearson"]) if row["ate_pearson"] else None,)
+              for key, row in MACRO.items()}
+    fig, axes = plt.subplots(1, 2, figsize=(11.4, 4.0), sharex=True, sharey=True)
+    fig.subplots_adjust(left=.105, right=.965, top=.69, bottom=.24, wspace=.20)
+    for dataset, ax in zip(DATASETS, axes):
+        ax.set_title(dataset, fontsize=13, fontweight="bold", loc="left", color=INK)
+        for y, budget in ((1, "zero"), (0, "full")):
+            model, baseline = pearson_leaders(scores, dataset, budget)
+            high, low = (scores[dataset, budget, m][0] for m in (model, baseline))
+            ax.plot((low, high), (y-.14, y+.14), color="#9eafb7", linewidth=1.4)
+            ax.scatter(low, y-.14, marker="o", s=52, facecolor="white", edgecolor=ORANGE, linewidth=1.8, zorder=3)
+            ax.scatter(high, y+.14, marker="D", s=54, color=TEAL, zorder=3)
+            ax.annotate(f"{ALIASES.get(model, model)}  {high:.4f}", (high, y+.14), xytext=(0, 8),
+                        textcoords="offset points", ha="center", color=TEAL, fontsize=9, fontweight="bold")
+            ax.annotate(f"{low:.4f}", (low, y-.14), xytext=(0, -13),
+                        textcoords="offset points", ha="center", color=ORANGE, fontsize=9)
+        ax.set(xlim=(.50, .88), ylim=(-.48, 1.58), xticks=(.50,.60,.70,.80,.88), xlabel="ATE-Pearson")
+        ax.set_yticks((0,1), ("Full", "Zero"))
+        base_ax(ax)
+    fig.suptitle("Best model and simple baseline by dataset", x=.105, y=.93, ha="left",
+                 fontsize=21, color=INK, fontweight="bold")
+    fig.text(.105, .819, "Each comparison uses the same protocol and its held-out test cells.",
+             fontsize=10, color=MUTED)
+    fig.legend(handles=[
+        Line2D([0], [0], marker="D", color=TEAL, linestyle="none", label="Highest-scoring model"),
+        Line2D([0], [0], marker="o", color=ORANGE, markerfacecolor="white", linestyle="none", label="Highest-scoring simple baseline"),
+    ], loc="lower center", ncol=2, bbox_to_anchor=(.55,.045), frameon=False, fontsize=9)
+    return fig
+
+
 def export(fig,name,pdf=None):
     path=FIGURES/name
     fig.savefig(path.with_suffix(".png"),dpi=150,facecolor=FIGBG)
-    fig.savefig(path.with_suffix(".svg"),facecolor=FIGBG,metadata={"Date":None})
+    svg = path.with_suffix(".svg")
+    fig.savefig(svg, facecolor=FIGBG, metadata={"Date": None})
+    lines = svg.read_text(encoding="utf-8").splitlines()
+    svg.write_bytes(("\n".join(line.rstrip() for line in lines) + "\n").encode("utf-8"))
     if pdf is not None:
         pdf.savefig(fig,facecolor=FIGBG)
     plt.close(fig)
@@ -208,6 +244,7 @@ def main():
         export(scatter_examples(("CRADLE-VAE","LatentAdditive","EpiK"),"How predicted effects match observations"),"04_myod1",pdf)
         export(r2_tradeoffs(),"05_r2_tradeoffs",pdf)
     export(scatter_examples(("SAMS-VAE",),"SAMS-VAE single-target example"),"samsvae_myod1")
+    export(dataset_benchmark(),"06_dataset_summary")
 
 if __name__=="__main__":
     main()

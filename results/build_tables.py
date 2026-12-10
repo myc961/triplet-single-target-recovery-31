@@ -182,6 +182,58 @@ def top_baselines(aggregate):
     return "各列最高简单基线 ATE-Pearson 为 " + "、".join(descriptions) + "。"
 
 
+def pearson_leaders(aggregate, dataset, budget):
+    """Return the model and baseline with highest ATE-Pearson for one protocol."""
+    def ranking(method):
+        pearson = aggregate[dataset, budget, method][0]
+        return pearson if pearson is not None else float("-inf")
+    model = max(METHODS, key=ranking)
+    baseline = max(BASELINES_ACTIVE[budget], key=ranking)
+    return model, baseline
+
+
+def dataset_summary(target, aggregate):
+    scores = []
+    for dataset in DATASETS:
+        for budget, label in BUDGETS.items():
+            model, baseline = pearson_leaders(aggregate, dataset, budget)
+            model_pearson, model_r2, *_ = aggregate[dataset, budget, model]
+            base_pearson, base_r2, *_ = aggregate[dataset, budget, baseline]
+            above = sum(aggregate[dataset, budget, m][0] > base_pearson for m in METHODS)
+            scores.append((f"{dataset} {label}",
+                           f"[{method_title(model)}](../learning-curves/methods/{model}.md#{dataset.lower()})",
+                           display_score(model_pearson), display_score(model_r2),
+                           method_title(baseline), display_score(base_pearson), display_score(base_r2),
+                           f"{model_pearson - base_pearson:+.4f}", f"{above}/{len(METHODS)}"))
+
+    content = [
+        "# 按数据集汇总实验结果",
+        "[31 种方法总表](../README.md#31-种方法总表) · [按方法查看结果图和训练曲线](../learning-curves/README.md) · [完整四项指标 CSV](scores-summary.csv)",
+        "每个数据集使用四组三靶组合。组内三个靶点轮流恢复并分别评分，组内三靶等权平均，再对四组等权平均。",
+        MODES,
+        "## 同一数据集与协议内的模型和基线",
+        "每行根据未取整的 ATE-Pearson 选出模型和简单基线，ATE-R² 来自各自同一条记录。最后一列统计 Pearson 严格超过该基线的模型数。",
+        table(("数据集与协议", "模型", "模型 ATE-Pearson", "模型 ATE-R²", "简单基线", "基线 ATE-Pearson",
+               "基线 ATE-R²", "Pearson 差值", "超基线模型数"), scores, numeric=2),
+        "![按数据集比较零测与全测各自第一的模型和简单基线](../gallery/figures/06_dataset_summary.png)",
+    ]
+    descriptions = {
+        "GSE90063": "使用未刺激的小鼠骨髓来源树突细胞。[Stat3 四方法结果和同次训练曲线](../learning-curves/stat3.md)",
+        "GSE211862": "使用 48 小时的小鼠胚胎成纤维细胞，重复 1。[Myod1 结果示例](../sams-vae/README.md)",
+    }
+    for dataset in DATASETS:
+        content.extend([f"## {dataset}", descriptions[dataset]])
+        combos = {r["panel"]: r["atoms"] for r in target if r["dataset"] == dataset}
+        listing = []
+        for panel, atoms in sorted(combos.items(), key=lambda pair: int(pair[0])):
+            links = " · ".join(f"[{label}结果](triplets/{dataset}-panel{panel}-{budget}.md)"
+                               for budget, label in BUDGETS.items())
+            listing.append(f"- 第 {panel} 组 **{atoms.replace('+', ' + ')}**　{links}")
+        content.append("\n".join(listing))
+    content.append("[数据、标签与划分](../protocol/README.md) · [指标和基线公式](formulas.md) · [本机结果核验](../VERIFICATION.md)")
+    save("dataset-summary.md", content)
+
+
 def triplet_pages(target, panel):
     records = {(r["dataset"], r["budget"], r["panel"], r["method"], r["target"]): r for r in target}
     means = {(r["dataset"], r["budget"], r["panel"], r["method"]): r for r in panel}
@@ -258,7 +310,8 @@ def main():
     save("README.md", [
         "# 31 种方法的实验结果",
         "[首页排名总表](../README.md) · [原论文任务核对](original-reproduction.md) · "
-        "[八组三靶的逐靶评分](triplets/README.md) · [逐靶结果图和训练曲线](../learning-curves/README.md)",
+        "[按数据集汇总](dataset-summary.md) · [八组三靶的逐靶评分](triplets/README.md) · "
+        "[逐靶结果图和训练曲线](../learning-curves/README.md)",
         MODES,
         "## 四项指标与原始精度",
         GUIDE,
@@ -269,6 +322,7 @@ def main():
         "另有 264 条简单基线评分。",
     ])
     triplet_pages(target, panel)
+    dataset_summary(target, summary)
     reproduction_page()
     print(f"Verified {len(METHODS)} methods, {len(target)} target rows, {len(panel)} panel rows and {len(summary)} macro rows.")
 

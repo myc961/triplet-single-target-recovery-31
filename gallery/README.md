@@ -16,6 +16,8 @@
 
 ## 两套数据的 ATE-Pearson
 
+[查看按数据集汇总的最佳模型、基线及逐组结果](../results/dataset-summary.md)
+
 ![31 种方法在两套数据上的零测和全测分数，竖虚线标记相同协议下最强的简单基线](figures/03_ate_pearson.png)
 
 同一行的点对应同一种方法。两套协议使用各自留出的测试细胞。模型及基线的四项分数都可在 [完整汇总](../results/scores-summary.csv) 查到。

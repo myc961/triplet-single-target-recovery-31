@@ -2,7 +2,7 @@
 
 **Single-target recovery from combinatorial perturbations.** 在 GSE90063 和 GSE211862 中，从已测组合推断单独施加某个靶点时的 RNA 表达变化。两个数据集各选四组三靶，每个靶点轮流评分。本仓库汇总 **31 种方法、1,488 项模型评分**。
 
-[四项指标完整 CSV](results/scores-summary.csv) ｜ [逐组合、逐靶结果](results/triplets/README.md) ｜ [结果图与训练曲线](learning-curves/README.md) ｜ [数据及划分](protocol/README.md) ｜ [Word 总表](results/31-method-report.docx)
+[按数据集汇总](results/dataset-summary.md) ｜ [四项指标完整 CSV](results/scores-summary.csv) ｜ [逐组合、逐靶结果](results/triplets/README.md) ｜ [结果图与训练曲线](learning-curves/README.md) ｜ [数据及划分](protocol/README.md) ｜ [Word 总表](results/31-method-report.docx)
 
 ## 31 种方法总表
 
