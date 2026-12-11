@@ -26,7 +26,7 @@
 
 ![第一组 Myod1 的实测与预测；各小图注出 ATE 和 Top20 的 Pearson 与 R²](figures/04_myod1.png)
 
-使用 GSE211862 第一组的 Myod1 举例。三种方法展示不同建模思路，逐靶示例结果与总表分数分别计算。[该组的零测得分](../results/triplets/GSE211862-panel1-zero.md) · [该组的全测得分](../results/triplets/GSE211862-panel1-full.md)
+使用 GSE211862 第一组的 Myod1 举例。图中四种方法的顺序与 Stat3 图例一致，各面板共用坐标范围和六边形计数色标。对角虚线对应预测效应等于实测效应。逐靶示例结果与总表分数分别计算。[该组的零测得分](../results/triplets/GSE211862-panel1-zero.md) · [该组的全测得分](../results/triplets/GSE211862-panel1-full.md)
 
 ## 全基因与 Top20 对效应幅度的拟合
 

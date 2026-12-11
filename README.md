@@ -2,7 +2,19 @@
 
 **Single-target recovery from combinatorial perturbations.** 在 GSE90063 和 GSE211862 中，从已测组合推断单独施加某个靶点时的 RNA 表达变化。两个数据集各选四组三靶，每个靶点轮流评分。本仓库汇总 **31 种方法、1,488 项模型评分**。
 
-[按数据集汇总](results/dataset-summary.md) ｜ [完整评分表](#完整评分表) ｜ [四项指标完整 CSV](results/scores-summary.csv) ｜ [逐组合、逐靶结果](results/triplets/README.md) ｜ [结果图与训练曲线](learning-curves/README.md) ｜ [数据及划分](protocol/README.md) ｜ [Word 总表](results/31-method-report.docx)
+[四套结果拼图](#四套结果拼图) ｜ [按数据集汇总](results/dataset-summary.md) ｜ [完整评分表](#完整评分表) ｜ [四项指标完整 CSV](results/scores-summary.csv) ｜ [逐组合、逐靶结果](results/triplets/README.md) ｜ [结果图与训练曲线](learning-curves/README.md) ｜ [数据及划分](protocol/README.md) ｜ [Word 总表](results/31-method-report.docx)
+
+## 四套结果拼图
+
+按数据集和测量协议查看。每个入口收录四组三靶组合的全部 12 张拼图，每张拼图包含同一靶点的 31 种方法。首页缩略图以第一组 Stat3 或 Myod1 为例。
+
+<table>
+<thead><tr><th scope="col">数据集</th><th scope="col">零测</th><th scope="col">全测</th></tr></thead>
+<tbody>
+<tr><th scope="row">GSE90063</th><td><a href="learning-curves/montages/GSE90063/zero/README.md"><img src="learning-curves/montages/GSE90063/zero/preview.png" width="420" alt="GSE90063 零测 Stat3 四方法六边形密度图"><br>打开 GSE90063 零测全部拼图</a></td><td><a href="learning-curves/montages/GSE90063/full/README.md"><img src="learning-curves/montages/GSE90063/full/preview.png" width="420" alt="GSE90063 全测 Stat3 四方法六边形密度图"><br>打开 GSE90063 全测全部拼图</a></td></tr>
+<tr><th scope="row">GSE211862</th><td><a href="learning-curves/montages/GSE211862/zero/README.md"><img src="learning-curves/montages/GSE211862/zero/preview.png" width="420" alt="GSE211862 零测 Myod1 四方法六边形密度图"><br>打开 GSE211862 零测全部拼图</a></td><td><a href="learning-curves/montages/GSE211862/full/README.md"><img src="learning-curves/montages/GSE211862/full/preview.png" width="420" alt="GSE211862 全测 Myod1 四方法六边形密度图"><br>打开 GSE211862 全测全部拼图</a></td></tr>
+</tbody>
+</table>
 
 ## 31 种方法总表
 

@@ -21,7 +21,9 @@
 
 ## GSE90063
 
-[按三靶组和靶点查看 GSE90063 的结果图和训练曲线](../learning-curves/by-dataset/GSE90063/README.md)
+[零测完整拼图](../learning-curves/montages/GSE90063/zero/README.md) · [全测完整拼图](../learning-curves/montages/GSE90063/full/README.md) · [按靶点查看 GSE90063 的结果图和训练曲线](../learning-curves/by-dataset/GSE90063/README.md)
+
+<a href="../learning-curves/montages/GSE90063/zero/README.md"><img src="../learning-curves/montages/GSE90063/zero/preview.png" width="400" alt="GSE90063 零测拼图"></a> <a href="../learning-curves/montages/GSE90063/full/README.md"><img src="../learning-curves/montages/GSE90063/full/preview.png" width="400" alt="GSE90063 全测拼图"></a>
 
 使用未刺激的小鼠骨髓来源树突细胞。[Stat3 四方法结果和同次训练曲线](../learning-curves/stat3.md)
 
@@ -32,7 +34,9 @@
 
 ## GSE211862
 
-[按三靶组和靶点查看 GSE211862 的结果图和训练曲线](../learning-curves/by-dataset/GSE211862/README.md)
+[零测完整拼图](../learning-curves/montages/GSE211862/zero/README.md) · [全测完整拼图](../learning-curves/montages/GSE211862/full/README.md) · [按靶点查看 GSE211862 的结果图和训练曲线](../learning-curves/by-dataset/GSE211862/README.md)
+
+<a href="../learning-curves/montages/GSE211862/zero/README.md"><img src="../learning-curves/montages/GSE211862/zero/preview.png" width="400" alt="GSE211862 零测拼图"></a> <a href="../learning-curves/montages/GSE211862/full/README.md"><img src="../learning-curves/montages/GSE211862/full/preview.png" width="400" alt="GSE211862 全测拼图"></a>
 
 使用 48 小时的小鼠胚胎成纤维细胞，重复 1。[Myod1 结果示例](../sams-vae/README.md)
 

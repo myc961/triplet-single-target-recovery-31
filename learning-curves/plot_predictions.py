@@ -321,6 +321,8 @@ def dataset_indexes(model_rows, runs, check):
             f"[切换到另一个数据集](../{next(d for d in DATASETS if d != dataset)}/README.md)", "",
             f"本页汇集已发布的 {len(collection)} 张逐靶预测图和 {curve_count} 张拟合曲线。"
             "选一个靶点后，可按零测和全测查看所有方法。", "",
+            f"[零测完整拼图](../../montages/{dataset}/zero/README.md) · "
+            f"[全测完整拼图](../../montages/{dataset}/full/README.md)", "",
             "## 四组三靶组合", "",
             "| 组别 | 按靶点查看预测图与训练曲线 | 逐靶评分表 |",
             "| --- | --- | --- |",
@@ -345,6 +347,49 @@ def dataset_indexes(model_rows, runs, check):
         put(folder / "README.md", "\n".join(body), check)
 
 
+def montage_indexes(model_rows, check):
+    sections = defaultdict(lambda: defaultdict(dict))
+    for row in model_rows:
+        key = (row["dataset"], row["budget"])
+        panel = sections[key][row["panel"]]
+        panel[row["target"]] = row["atoms"]
+
+    for (dataset, budget), panels in sections.items():
+        label = BUDGET_LABELS[budget]
+        other = "full" if budget == "zero" else "zero"
+        example = "Stat3" if dataset == "GSE90063" else "Myod1"
+        parts = [
+            f"# {dataset} · {label} · 逐基因结果拼图", "",
+            "[四套拼图入口](../../../../README.md#四套结果拼图) · "
+            f"[{BUDGET_LABELS[other]}拼图](../{other}/README.md) · "
+            f"[按靶点查看原图与训练曲线](../../../by-dataset/{dataset}/README.md)", "",
+            "本页按四组三靶组合排版。每组的三个靶点各有一张拼图，每张包含该靶点的全部 31 种方法。"
+            "横轴为实测表达效应，纵轴为预测效应，虚线表示二者相等，六边形的颜色表示区域内的基因数。"
+            "每个方法的小图列出该靶点的四项评分。", "",
+            f"![{dataset} {label}第一组 {example} 的四方法预览](preview.png)", "",
+        ]
+        for panel in sorted(panels, key=int):
+            entries = panels[panel]
+            atoms = next(iter(entries.values())).split("+")
+            group_scores = f"../../../../results/triplets/{dataset}-panel{panel}-{budget}.md"
+            parts.extend([
+                f"## 第 {panel} 组 · {' + '.join(atoms)}", "",
+                f"[本组逐靶四项指标及基线]({group_scores})", "",
+            ])
+            for target in atoms:
+                chart = f"panel{panel}-{target}.svg"
+                curves = f"../../../by-dataset/{dataset}/panel{panel}-{target}.md"
+                parts.extend([
+                    "<details open>" if panel == "1" and target == example else "<details>",
+                    f"<summary>{target} · 展开 31 种方法的拼图</summary>", "",
+                    f"[打开完整拼图]({chart}) · [原图与对应训练曲线]({curves})", "",
+                    f"![{dataset} {label}第 {panel} 组 {target} 的 31 种方法]({chart})", "",
+                    "</details>", "",
+                ])
+        destination = CURVES / "montages" / dataset / budget / "README.md"
+        put(destination, "\n".join(parts), check)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="check existing plots and method pages")
@@ -360,6 +405,7 @@ def main():
         raise ValueError("Score rows and curve records must match one for one")
 
     dataset_indexes(model_rows, joint_runs, args.check)
+    montage_indexes(model_rows, args.check)
     if args.dataset_index_only:
         print(f"Indexed {len(model_rows)} published prediction charts by dataset and target.")
         return

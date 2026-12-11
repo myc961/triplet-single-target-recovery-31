@@ -6,13 +6,15 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
+from matplotlib.colors import LogNorm
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyBboxPatch
+from matplotlib.ticker import MaxNLocator
 import numpy as np
 
 HOME=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(HOME/"results"))
-from verify_scores import rows, score
+from verify_scores import match, rows, score
 from build_tables import pearson_leaders
 
 FIGURES=HOME/"gallery/figures"
@@ -132,37 +134,79 @@ def comparison():
              fontsize=8.6,color=MUTED)
     return fig
 
-def scatter_examples(methods, title):
-    fold="panel1__GSE211862_Myod1"
-    bundles={}
+def prediction_examples(methods, title):
+    dataset, panel, target = "GSE211862", "1", "Myod1"
+    fold = f"panel{panel}__{dataset}_{target}"
+    records = {
+        (row["budget"], row["method"]): row
+        for row in rows("scores-per-target.csv")
+        if (row["dataset"], row["panel"], row["target"]) == (dataset, panel, target)
+    }
+    bundles = {}
+    limit = 0.0
     for budget in BUDGETS:
-        with np.load(HOME/"results/vectors"/f"{budget}.npz",allow_pickle=False) as data:
-            bundles[budget]=(data[f"{fold}__truth"],[data[f"{fold}__{method}"] for method in methods])
-    maxabs=max(np.abs(arr).max() for a,b in bundles.values() for arr in [a,*b])*1.05
-    fig,axes=plt.subplots(len(methods),2,figsize=(10,4.6 if len(methods)==1 else 11.4),sharex=True,sharey=True,squeeze=False)
-    fig.subplots_adjust(left=.13,right=.96,bottom=.20 if len(methods)==1 else .11,top=.71 if len(methods)==1 else .82,hspace=.61,wspace=.22)
-    for j,budget in enumerate(BUDGETS):
-        truth,values=bundles[budget]
-        for i,(method,prediction) in enumerate(zip(methods,values)):
-            ax=axes[i,j]
-            a,r2,b,t2=score(prediction,truth)
-            ax.set_title(f"{ALIASES.get(method,method)} | {budget.title()}\nATE r {a:.3f} · R² {r2:.3f}\nTop20 r {b:.3f} · R² {t2:.3f}",
-                         fontsize=9.7,color=INK,loc="left",pad=8,linespacing=1.4)
-            ax.scatter(truth,prediction,s=6,c=TEAL if j==0 else ORANGE,alpha=.24,edgecolors="none",rasterized=True)
-            top=np.argsort(np.abs(truth),kind="stable")[-20:]
-            ax.scatter(truth[top],prediction[top],s=21,facecolors="none",edgecolors=INK,linewidths=.6)
-            ax.plot((-maxabs,maxabs),(-maxabs,maxabs),color=MUTED,linestyle="--",lw=.8)
-            ax.set(xlim=(-maxabs,maxabs),ylim=(-maxabs,maxabs),aspect="equal")
-            if i==len(methods)-1:
-                ax.set_xlabel("Observed effect")
-            if j==0:
-                ax.set_ylabel("Predicted effect")
-            base_ax(ax)
-    fig.suptitle(title,x=.065,y=.972,ha="left",fontsize=20,color=INK,fontweight="bold")
-    fig.text(.065,.915 if len(methods)>1 else .863,"GSE211862 · panel 1 · Myod1 · 2,000 genes; outlined points mark Top20",
-             color=MUTED,fontsize=9.5)
-    fig.text(.065,.027,"Axes show expression change relative to matched controls. Zero and full use different held-out cells.",fontsize=8.6,color=MUTED)
+        with np.load(HOME / "results" / "vectors" / f"{budget}.npz", allow_pickle=False) as vectors:
+            observed = vectors[f"{fold}__truth"]
+            predictions = {method: vectors[f"{fold}__{method}"] for method in MODELS}
+        bundles[budget] = observed, predictions
+        limit = max(limit, *(np.abs(arr).max() for arr in (observed, *predictions.values())))
+    limit = float(limit) * 1.08
+
+    columns = len(methods)
+    fig, axes = plt.subplots(2, columns, figsize=(5.6 if columns == 1 else 15.6, 8.9),
+                            sharex=True, sharey=True, squeeze=False)
+    left = .25 if columns == 1 else .13
+    fig.subplots_adjust(left=left, right=.96, top=.78, bottom=.16, wspace=.12, hspace=.55)
+    norm = LogNorm(vmin=1, vmax=2000)
+    for i, budget in enumerate(BUDGETS):
+        observed, predictions = bundles[budget]
+        for j, method in enumerate(methods):
+            ax = axes[i, j]
+            prediction = predictions[method]
+            record = records[budget, method]
+            metrics = score(prediction, observed)
+            match(metrics, record, (dataset, panel, target, budget, method))
+            hexes = ax.hexbin(observed, prediction, gridsize=37, mincnt=1, cmap="viridis",
+                              norm=norm, extent=(-limit, limit, -limit, limit), linewidths=0)
+            if int(hexes.get_array().sum()) != observed.size:
+                raise ValueError(f"{budget}/{method} hexbin did not account for all {observed.size} genes")
+            ax.axhline(0, color="#E1E9ED", linewidth=.8, zorder=0)
+            ax.axvline(0, color="#E1E9ED", linewidth=.8, zorder=0)
+            ax.plot((-limit, limit), (-limit, limit), color=MUTED, linestyle="--", linewidth=1)
+            ax.set(xlim=(-limit, limit), ylim=(-limit, limit), aspect="equal")
+            ax.xaxis.set_major_locator(MaxNLocator(nbins=4, symmetric=True))
+            ax.yaxis.set_major_locator(MaxNLocator(nbins=4, symmetric=True))
+            ax.tick_params(labelsize=8.5, colors=INK, labelleft=j == 0, labelbottom=i == 1)
+            for spine in ax.spines.values():
+                spine.set_color("#91A6AE")
+            if i == 0:
+                ax.text(.5, 1.23, ALIASES.get(method, method), transform=ax.transAxes,
+                        ha="center", fontsize=12, fontweight="bold", color=INK)
+            for x, label, value in zip((.08, .36, .64, .92),
+                                       ("ATE-P", "ATE-R²", "Top20-P", "Top20-R²"), metrics):
+                ax.text(x, 1.13, label, transform=ax.transAxes, ha="center", fontsize=8, color=MUTED)
+                ax.text(x, 1.055, "—" if value is None else f"{value:.4f}", transform=ax.transAxes,
+                        ha="center", fontsize=9, fontweight="bold", color=INK)
+        box = axes[i, 0].get_position()
+        fig.text(left - .012, box.y0 + box.height * .64, budget.title(), ha="right", color=TEAL,
+                 fontsize=11, fontweight="bold")
+        fig.text(left - .012, box.y0 + box.height * .54, f'{record["target_test"]} test cells',
+                 ha="right", color=MUTED, fontsize=8)
+
+    fig.suptitle(title, x=.08, y=.963, ha="left", color=INK, fontsize=21, fontweight="bold")
+    fig.text(.08, .897, f"{dataset} / Triplet {panel} / {target} / 2,000 scored genes",
+             fontsize=10, color=MUTED)
+    fig.supxlabel("Observed expression effect", x=(left + .96) / 2, y=.105, fontsize=11, color=INK)
+    fig.supylabel("Predicted expression effect", x=.02, y=.49, fontsize=11, color=INK)
+    bar = fig.add_axes([.48, .060, .44, .015])
+    cbar = fig.colorbar(hexes, cax=bar, orientation="horizontal", ticks=[1, 10, 100, 1000, 2000])
+    cbar.set_ticks([1, 10, 100, 1000, 2000], labels=["1", "10", "100", "1,000", "2,000"])
+    cbar.set_label("Genes per hexagon (log scale)", fontsize=8, color=INK)
+    cbar.ax.tick_params(labelsize=7.5, colors=MUTED)
     return fig
+
+
+
 
 def r2_tradeoffs():
     fig,axes=plt.subplots(1,2,figsize=(10.4,4.9),sharex=True,sharey=True)
@@ -241,9 +285,10 @@ def main():
         export(protocol(),"01_task",pdf)
         export(method_overview(),"02_method_families",pdf)
         export(comparison(),"03_ate_pearson",pdf)
-        export(scatter_examples(("CRADLE-VAE","LatentAdditive","EpiK"),"How predicted effects match observations"),"04_myod1",pdf)
+        export(prediction_examples(("SAMS-VAE", "CRADLE-VAE", "PerturbedVAE", "LatentAdditive"),
+                                   "Myod1: observed and predicted expression effects"), "04_myod1", pdf)
         export(r2_tradeoffs(),"05_r2_tradeoffs",pdf)
-    export(scatter_examples(("SAMS-VAE",),"SAMS-VAE single-target example"),"samsvae_myod1")
+    export(prediction_examples(("SAMS-VAE",),"Myod1: SAMS-VAE"),"samsvae_myod1")
     export(dataset_benchmark(),"06_dataset_summary")
 
 if __name__=="__main__":

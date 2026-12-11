@@ -257,7 +257,13 @@ def dataset_summary(target, aggregate):
     for dataset in DATASETS:
         content.extend([
             f"## {dataset}",
-            f"[按三靶组和靶点查看 {dataset} 的结果图和训练曲线](../learning-curves/by-dataset/{dataset}/README.md)",
+            f"[零测完整拼图](../learning-curves/montages/{dataset}/zero/README.md) · "
+            f"[全测完整拼图](../learning-curves/montages/{dataset}/full/README.md) · "
+            f"[按靶点查看 {dataset} 的结果图和训练曲线](../learning-curves/by-dataset/{dataset}/README.md)",
+            f'<a href="../learning-curves/montages/{dataset}/zero/README.md">'
+            f'<img src="../learning-curves/montages/{dataset}/zero/preview.png" width="400" alt="{dataset} 零测拼图"></a> '
+            f'<a href="../learning-curves/montages/{dataset}/full/README.md">'
+            f'<img src="../learning-curves/montages/{dataset}/full/preview.png" width="400" alt="{dataset} 全测拼图"></a>',
             descriptions[dataset],
         ])
         combos = {r["panel"]: r["atoms"] for r in target if r["dataset"] == dataset}
