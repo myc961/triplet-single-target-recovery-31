@@ -21,6 +21,8 @@
 
 ## GSE90063
 
+[按三靶组和靶点查看 GSE90063 的结果图和训练曲线](../learning-curves/by-dataset/GSE90063/README.md)
+
 使用未刺激的小鼠骨髓来源树突细胞。[Stat3 四方法结果和同次训练曲线](../learning-curves/stat3.md)
 
 - 第 1 组 **Nfkb1 + Stat1 + Stat3**　[零测结果](triplets/GSE90063-panel1-zero.md) · [全测结果](triplets/GSE90063-panel1-full.md)
@@ -29,6 +31,8 @@
 - 第 4 组 **Maff + Nfkb1 + Stat1**　[零测结果](triplets/GSE90063-panel4-zero.md) · [全测结果](triplets/GSE90063-panel4-full.md)
 
 ## GSE211862
+
+[按三靶组和靶点查看 GSE211862 的结果图和训练曲线](../learning-curves/by-dataset/GSE211862/README.md)
 
 使用 48 小时的小鼠胚胎成纤维细胞，重复 1。[Myod1 结果示例](../sams-vae/README.md)
 

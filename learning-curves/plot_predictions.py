@@ -264,9 +264,92 @@ def stat3_page(plots, runs):
     return "\n".join(body) + "\n"
 
 
+def dataset_target_page(folds, runs):
+    example = folds[0]
+    dataset, panel, target = (example[column] for column in ("dataset", "panel", "target"))
+    atoms = example["atoms"].replace("+", " + ")
+    scores = f"../../../results/triplets/{dataset}-panel{panel}"
+    body = [
+        f"# {dataset} · 第 {panel} 组 · {target}", "",
+        f"三靶组合 **{atoms}**。每行的预测图与曲线来自同一方法、靶点和协议。各协议按该靶点的 ATE-Pearson 从高到低排列。", "",
+        f"[返回 {dataset} 图集](README.md) · [零测逐靶评分]({scores}-zero.md) · [全测逐靶评分]({scores}-full.md)", "",
+        "点击图可查看原图。MapPFN 和 TabPFNv2 使用冻结权重推断，曲线栏留空。", "",
+    ]
+    for budget in BUDGETS:
+        group = sorted(
+            (r for r in folds if r["budget"] == budget),
+            key=lambda r: (-float(r["ate_pearson"]), r["method"]),
+        )
+        tag = "<details open>" if budget == "zero" else "<details>"
+        n_test = {r["target_test"] for r in group}
+        if len(n_test) != 1:
+            raise ValueError(f"Inconsistent held-out cell count for {dataset} {panel} {target} {budget}")
+        body.extend([
+            tag, f"<summary>{BUDGET_LABELS[budget]} · {len(group)} 种方法 · {n_test.pop()} 个测试细胞</summary>", "",
+            "| 方法 | 实测与预测效应 | 拟合或训练曲线 |", "| --- | --- | --- |",
+        ])
+        for row in group:
+            method = row["method"]
+            name = DISPLAY_NAMES.get(method, method)
+            link = f'[{name}](../../methods/{method}.md#{dataset.lower()})'
+            summary = f'{link}<br>ATE-Pearson {display_score(float(row["ate_pearson"]))}'
+            prediction, curve = relative_plots(row, runs[fit_key(row)])
+            result_img = thumbnail("../../" + prediction, f'{name} {target} {BUDGET_LABELS[budget]} 实测与预测')
+            loss_img = thumbnail("../../" + curve if curve else None, f'{name} {target} {BUDGET_LABELS[budget]} 拟合曲线')
+            body.append(f"| {summary} | {result_img} | {loss_img} |")
+        body.extend(["", "</details>", ""])
+    return "\n".join(body)
+
+
+def dataset_indexes(model_rows, runs, check):
+    showcases = {
+        "GSE90063": ("Stat3", "../../figures/stat3-result-hexbin.png", "../../stat3.md"),
+        "GSE211862": ("Myod1", "../../../gallery/figures/04_myod1.png", "panel1-Myod1.md"),
+    }
+    datasets = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
+    for row in model_rows:
+        datasets[row["dataset"]][row["panel"]][row["target"]].append(row)
+
+    for dataset in DATASETS:
+        panels = datasets[dataset]
+        collection = [row for targets in panels.values() for folds in targets.values() for row in folds]
+        curve_count = sum(bool(runs[fit_key(row)]["records"]) for row in collection)
+        folder = CURVES / "by-dataset" / dataset
+        body = [
+            f"# {dataset} 结果图与训练曲线", "",
+            "[返回数据集汇总](../../../results/dataset-summary.md) · [按方法查看](../../README.md) · "
+            f"[切换到另一个数据集](../{next(d for d in DATASETS if d != dataset)}/README.md)", "",
+            f"本页汇集已发布的 {len(collection)} 张逐靶预测图和 {curve_count} 张拟合曲线。"
+            "选一个靶点后，可按零测和全测查看所有方法。", "",
+            "## 四组三靶组合", "",
+            "| 组别 | 按靶点查看预测图与训练曲线 | 逐靶评分表 |",
+            "| --- | --- | --- |",
+        ]
+        for panel, targets in sorted(panels.items(), key=lambda part: int(part[0])):
+            scores = f"../../../results/triplets/{dataset}-panel{panel}"
+            atom_order = next(iter(targets.values()))[0]["atoms"].split("+")
+            links = []
+            for target in atom_order:
+                filename = f"panel{panel}-{target}.md"
+                links.append(f"[{target}]({filename})")
+                put(folder / filename, dataset_target_page(targets[target], runs), check)
+            body.append(
+                f"| 第 {panel} 组 | {' · '.join(links)} | [零测]({scores}-zero.md) · [全测]({scores}-full.md) |"
+            )
+        target, image, paired_page = showcases[dataset]
+        body.extend([
+            "", f"## 第 1 组 {target} 已发布示例", "",
+            f"![{dataset} 第 1 组 {target} 实测与预测效应]({image})", "",
+            f"[打开 {target} 的结果图与对应曲线]({paired_page})", "",
+        ])
+        put(folder / "README.md", "\n".join(body), check)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="check existing plots and method pages")
+    parser.add_argument("--dataset-index-only", action="store_true",
+                        help="build dataset pages using published figures")
     args = parser.parse_args()
     model_rows = [r for r in rows("scores-per-target.csv") if r["category"] == "model"]
     import csv
@@ -276,6 +359,10 @@ def main():
     if len(joint_runs) != len(run_rows) or set(joint_runs) != {fit_key(r) for r in model_rows}:
         raise ValueError("Score rows and curve records must match one for one")
 
+    dataset_indexes(model_rows, joint_runs, args.check)
+    if args.dataset_index_only:
+        print(f"Indexed {len(model_rows)} published prediction charts by dataset and target.")
+        return
     by_method = defaultdict(list)
     special = {}
     pairs = 0

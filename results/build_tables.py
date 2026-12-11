@@ -222,7 +222,11 @@ def dataset_summary(target, aggregate):
         "GSE211862": "使用 48 小时的小鼠胚胎成纤维细胞，重复 1。[Myod1 结果示例](../sams-vae/README.md)",
     }
     for dataset in DATASETS:
-        content.extend([f"## {dataset}", descriptions[dataset]])
+        content.extend([
+            f"## {dataset}",
+            f"[按三靶组和靶点查看 {dataset} 的结果图和训练曲线](../learning-curves/by-dataset/{dataset}/README.md)",
+            descriptions[dataset],
+        ])
         combos = {r["panel"]: r["atoms"] for r in target if r["dataset"] == dataset}
         listing = []
         for panel, atoms in sorted(combos.items(), key=lambda pair: int(pair[0])):
