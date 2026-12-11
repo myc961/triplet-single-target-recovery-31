@@ -172,6 +172,39 @@ def home_table(aggregate, prefix):
     return table(headers, rows, numeric=4)
 
 
+def home_score_section(aggregate):
+    settings = [(dataset, budget) for dataset in DATASETS for budget in BUDGETS]
+    order = sorted(METHODS, key=lambda method: (-aggregate["GSE90063", "zero", method][0], method_title(method)))
+    table_lines = [
+        '<table>', '<thead>',
+        '<tr><th rowspan="2" scope="col">方法或基线</th>'
+        + "".join(f'<th colspan="4" scope="colgroup">{dataset} {BUDGETS[budget]}</th>'
+                  for dataset, budget in settings) + '</tr>',
+        '<tr>' + "".join(f'<th scope="col">{label}</th>' for _ in settings for label in HEADERS) + '</tr>',
+        '</thead>', '<tbody>',
+    ]
+    for method in (*order, *BASELINES):
+        name = escape(method_title(method))
+        label = (f'<a href="learning-curves/methods/{method}.md">{name}</a>'
+                 if method in METHODS else f'<strong>基线</strong> · {name}')
+        cells = []
+        for dataset, budget in settings:
+            scores = aggregate.get((dataset, budget, method))
+            cells.extend(map(display_score, scores) if scores is not None else ("",) * len(METRICS))
+        table_lines.append(f'<tr><th scope="row" align="left">{label}</th>'
+                           + "".join(f'<td align="right">{value}</td>' for value in cells) + '</tr>')
+    table_lines.extend(['</tbody>', '</table>'])
+    return "\n\n".join([
+        "## 完整评分表",
+        "每个数据集和协议均列出四项指标。先对同组三个靶点等权平均，再对四组三靶等权平均。"
+        "方法沿用上表顺序，六类简单基线列在底部。表格可横向滚动。",
+        "**—** 表示指标无定义，例如零效应基线的 Pearson。空白表示该基线在该协议下不适用。",
+        "\n".join(table_lines),
+        "[原始精度 CSV](results/scores-summary.csv) · [八组三靶的全量逐靶评分](results/triplets/README.md) · "
+        "[四项指标及基线公式](results/formulas.md)",
+    ])
+
+
 def top_baselines(aggregate):
     descriptions = []
     for dataset in DATASETS:
@@ -297,14 +330,19 @@ def reproduction_page():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--home", action="store_true", help="Print the homepage table with repository-root links")
+    parser.add_argument("--home-scores", action="store_true", help="Print the homepage complete score section")
     args = parser.parse_args()
     target, panel, summary = audit()
+    if args.home_scores:
+        print(home_score_section(summary))
+        return
     if args.home:
         print("\n\n".join([
             "方法按 GSE90063 零测 ATE-Pearson 从高到低排序。浅青底色标记后来加入的 20 种方法。"
             "四列均为每个数据集和协议的平均 ATE-Pearson。",
             home_table(summary, "results/"),
             top_baselines(summary),
+            home_score_section(summary),
             "[四项指标汇总 CSV](results/scores-summary.csv) · "
             "[八组三靶的逐靶评分](results/triplets/README.md) · "
             "[原论文任务核对](results/original-reproduction.md) · [结果索引](results/README.md)",
