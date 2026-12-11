@@ -197,7 +197,7 @@ def home_score_section(aggregate):
     return "\n\n".join([
         "## 完整评分表",
         "每个数据集和协议均列出四项指标。先对同组三个靶点等权平均，再对四组三靶等权平均。"
-        "方法沿用上表顺序，六类简单基线列在底部。表格可横向滚动。",
+        "方法按 GSE90063 零测 ATE-Pearson 从高到低排列，六类简单基线列在底部。表格可横向滚动。",
         "**—** 表示指标无定义，例如零效应基线的 Pearson。空白表示该基线在该协议下不适用。",
         "\n".join(table_lines),
         "[原始精度 CSV](results/scores-summary.csv) · [八组三靶的全量逐靶评分](results/triplets/README.md) · "
@@ -344,11 +344,11 @@ def main():
         return
     if args.home:
         print("\n\n".join([
+            home_score_section(summary),
             "方法按 GSE90063 零测 ATE-Pearson 从高到低排序。浅青底色标记后来加入的 20 种方法。"
             "四列均为每个数据集和协议的平均 ATE-Pearson。",
             home_table(summary, "results/"),
             top_baselines(summary),
-            home_score_section(summary),
             "[四项指标汇总 CSV](results/scores-summary.csv) · "
             "[八组三靶的逐靶评分](results/triplets/README.md) · "
             "[原论文任务核对](results/original-reproduction.md) · [结果索引](results/README.md)",
